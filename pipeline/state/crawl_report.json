@@ -1,19 +1,24 @@
 {
- "started_at": "2026-11-24T10:59:08+00:00",
- "finished_at": "2026-11-24T11:02:06+00:00",
- "duration_s": 178.3,
+ "started_at": "2026-11-30T17:48:19+00:00",
+ "finished_at": "2026-11-30T18:03:05+00:00",
+ "duration_s": 885.3,
  "offline": false,
- "labs_total": 114,
+ "labs_total": 462,
  "labs_by_status": {
-  "ok": 113,
+  "ok": 287,
+  "pending": 100,
+  "none": 68,
+  "js_rendered": 1,
+  "restricted": 3,
+  "blocked": 2,
   "error": 1
  },
- "pages_total": 215,
- "pages_new": 195,
- "pages_changed": 0,
- "pages_unchanged": 16,
- "pages_error": 4,
- "pages_duplicate": 0,
+ "pages_total": 774,
+ "pages_new": 36,
+ "pages_changed": 38,
+ "pages_unchanged": 684,
+ "pages_error": 8,
+ "pages_duplicate": 8,
  "pages_stale": 0,
  "little_text_pages": [
   "https://www.epfl.ch/labs/dc-lab/fr/projets-etudiant/",
@@ -21,6 +26,10 @@
   "https://www.epfl.ch/labs/lgb/open-positions/",
   "https://www.epfl.ch/labs/lhe/a-propos/",
   "https://www.epfl.ch/labs/mcs/mcs-laboratory-for-maintenance-and-safety-of-structures/education-nouvelle/",
+  "https://www.epfl.ch/labs/dcsl/ma-ba-projects/",
+  "https://www.epfl.ch/schools/ic/ipg/research-topics/",
+  "https://www.epfl.ch/labs/lia/wp-content/uploads/2023/01/proposal_484-1.pdf",
+  "https://www.epfl.ch/labs/emc/projects/",
   "https://www.epfl.ch/labs/jaksic-lab/homepage/masters-projects/",
   "https://www.epfl.ch/labs/hanahan-lab/teaching/",
   "https://www.epfl.ch/labs/lgc/index-html/student-projects/"
@@ -39,8 +48,32 @@
    "error": "HTTP 404"
   },
   {
-   "lab": "enac-eerl",
-   "url": "https://www.epfl.ch/labs/eerl/eerl-home-page/master-and-sie-projects/aerosol-background-concentrations-at-neumayer-station-iii/",
+   "lab": "ic-cvlab",
+   "url": "https://www.epfl.ch/labs/cvlab/projects/stacked-objects-counting-segmenting-reconstructing/",
+   "status": "error",
+   "error": "HTTP 404"
+  },
+  {
+   "lab": "ic-lsir",
+   "url": "https://www.epfl.ch/labs/lsir/teaching/student-project-offers/lsir_project_guidelines/",
+   "status": "error",
+   "error": "HTTP 404"
+  },
+  {
+   "lab": "sti-lasa",
+   "url": "https://www.epfl.ch/labs/lasa/student-projects/microsurgery-skill-assesment/",
+   "status": "error",
+   "error": "HTTP 404"
+  },
+  {
+   "lab": "sti-lidiap",
+   "url": "https://www.epfl.ch/labs/idiap/student-projects/Idiap",
+   "status": "error",
+   "error": "HTTP 404"
+  },
+  {
+   "lab": "sti-lrese",
+   "url": "https://www.epfl.ch/labs/lrese/education/fb301d87-d1b2-4f77-aca2-e33274c90863",
    "status": "error",
    "error": "HTTP 404"
   },
@@ -52,9 +85,9 @@
   }
  ],
  "fetcher": {
-  "network": 169,
-  "cache_hits": 47,
-  "not_modified": 11,
-  "errors": 4
+  "network": 806,
+  "cache_hits": 0,
+  "not_modified": 48,
+  "errors": 8
  }
 }

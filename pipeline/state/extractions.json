@@ -1,19 +1,19 @@
 {
  "version": 1,
- "updated_at": "2026-11-24T12:39:30+00:00",
+ "updated_at": "2026-11-30T18:06:51+00:00",
  "pages": {
   "http://bigwww.epfl.ch/teaching/projects/subject.html": {
    "key": {
-    "content_hash": "cf9599ff945f23f9bcfb1db6bbf134a0623096a031e51fb02ea4729f7ea403cd",
+    "content_hash": "a94cc41d9a9045ba67f9896181aa622dcffdbc48a1cb8b38a6af2ef8a9810972",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "sti-lib"
    ],
-   "extracted_at": "2026-11-24T09:25:41+00:00",
-   "input_tokens": 38944,
-   "output_tokens": 4743,
+   "extracted_at": "2026-11-30T18:03:05+00:00",
+   "input_tokens": 38466,
+   "output_tokens": 2719,
    "truncated": false,
    "error": null,
    "page_kind": "project_list",
@@ -22,7 +22,7 @@
     {
      "title": "Continuous-Domain Phase Retrieval in Dimension One",
      "lab_acronym": null,
-     "summary": "Studies the phase retrieval problem in a continuous-domain framework in one dimension. The page lists it under available projects.",
+     "summary": "Studies phase retrieval for one-dimensional signals in a continuous-domain framework. The page gives only the title and listing details.",
      "project_types": [
       "semester_master",
       "semester_bachelor"
@@ -43,7 +43,7 @@
     {
      "title": "Training Complex-Valued Denoisers for Phase Retrieval",
      "lab_acronym": null,
-     "summary": "Training complex-valued denoisers for use in phase retrieval. The project belongs to the lab's phase retrieval work.",
+     "summary": "Aims to train complex-valued denoising networks to be used as priors for phase retrieval. The page gives only the title and listing details.",
      "project_types": [
       "semester_master"
      ],
@@ -64,15 +64,15 @@
     {
      "title": "Exploring Global Youth Art Through AI: A Semantic Analysis of the IMAJ Collection",
      "lab_acronym": null,
-     "summary": "Semantic analysis of the IMAJ youth art drawing collection using AI methods to explore global youth art.",
+     "summary": "Applies AI-based semantic analysis to the IMAJ / UNESCO collection of youth drawings to extract insights from the artworks. The page gives only the title and listing details.",
      "project_types": [
       "semester_master",
       "semester_bachelor"
      ],
      "domains": [
-      "digital humanities",
       "computer vision",
-      "machine learning"
+      "artificial intelligence",
+      "digital humanities"
      ],
      "skills": [],
      "language": "EN",
@@ -86,7 +86,7 @@
     {
      "title": "High-Dimensional Gaussian Sampling: Cholesky versus Markov",
      "lab_acronym": null,
-     "summary": "Compares Cholesky-based and Markov-based approaches for sampling from high-dimensional Gaussian distributions.",
+     "summary": "Compares Cholesky-based and Markov-based methods for sampling high-dimensional Gaussian distributions. The page gives only the title and listing details.",
      "project_types": [
       "semester_master",
       "master_thesis"
@@ -94,7 +94,7 @@
      "domains": [
       "numerical methods",
       "statistics",
-      "probabilistic inference"
+      "imaging"
      ],
      "skills": [],
      "language": "EN",
@@ -107,7 +107,7 @@
     {
      "title": "Sampling from Learned Regularizers",
      "lab_acronym": null,
-     "summary": "Sampling methods based on learned regularizers for inverse problems.",
+     "summary": "Investigates how to sample from regularizers learned for inverse problems. The page gives only the title and listing details.",
      "project_types": [
       "semester_master"
      ],
@@ -123,21 +123,21 @@
       "Youssef Haouchat",
       "Bassam El Rawas"
      ],
-     "status": "available",
+     "status": "reserved",
      "academic_period": null
     },
     {
      "title": "Analysis of dendritic spine changes using deep-learning encoding in a latent space",
      "lab_acronym": null,
-     "summary": "Analyses changes in dendritic spines using deep-learning encoding in a latent space.",
+     "summary": "Analyses changes in dendritic spines using deep-learning encoding in a latent space. The page gives only the title and listing details.",
      "project_types": [
       "semester_master",
       "master_thesis"
      ],
      "domains": [
-      "neuroscience imaging",
+      "biomedical imaging",
       "deep learning",
-      "microscopy"
+      "neuroscience"
      ],
      "skills": [],
      "language": "EN",
@@ -151,14 +151,14 @@
     {
      "title": "Automated image analysis of tau fibrils in the human Alzheimer's disease brain",
      "lab_acronym": null,
-     "summary": "Automated image analysis of tau fibrils in human Alzheimer's disease brain tissue.",
+     "summary": "Develops automated image analysis of tau fibrils in human Alzheimer's disease brain tissue. The page gives only the title and listing details.",
      "project_types": [
       "semester_master"
      ],
      "domains": [
       "biomedical imaging",
       "image analysis",
-      "neurodegenerative disease"
+      "neuroscience"
      ],
      "skills": [],
      "language": "EN",
@@ -1032,15 +1032,15 @@
   },
   "https://bigwww.epfl.ch/teaching/projects/abstract.html?f=00472": {
    "key": {
-    "content_hash": "688a833d15a4e6ccd084f4be1db8bdac08486e7fa0628d6cfb27a98f087f2de0",
+    "content_hash": "38636358c175ae3968923b9347d4e77216d16564363ce024273a93583ab848d0",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "sti-lib"
    ],
-   "extracted_at": "2026-11-24T09:28:10+00:00",
-   "input_tokens": 4467,
+   "extracted_at": "2026-11-30T18:03:17+00:00",
+   "input_tokens": 3995,
    "output_tokens": 304,
    "truncated": false,
    "error": null,
@@ -1132,16 +1132,16 @@
   },
   "https://bigwww.epfl.ch/teaching/projects/abstract.html?f=00475": {
    "key": {
-    "content_hash": "7ceb5342a4685ba571964fbcef9b17b44c5e622067cd145a48c1e564ac6b5684",
+    "content_hash": "56b3ab944061d32cce758e4a1f949d66fda21dfe3434e0ac8c79cd0c8b69b15c",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "sti-lib"
    ],
-   "extracted_at": "2026-11-24T09:28:27+00:00",
-   "input_tokens": 4619,
-   "output_tokens": 251,
+   "extracted_at": "2026-11-30T18:03:19+00:00",
+   "input_tokens": 4138,
+   "output_tokens": 253,
    "truncated": false,
    "error": null,
    "page_kind": "no_projects",
@@ -1150,16 +1150,16 @@
   },
   "https://bigwww.epfl.ch/teaching/projects/index.html?view=all": {
    "key": {
-    "content_hash": "fc496f1557370d1d9f79c2070f4e95e0eb5dfa829756df7181746cd2c4adec77",
+    "content_hash": "8b0803539836a088753070b049214019015bd9af2bad06f0ee527cdc9451025d",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "sti-lib"
    ],
-   "extracted_at": "2026-11-24T09:28:33+00:00",
-   "input_tokens": 39020,
-   "output_tokens": 2590,
+   "extracted_at": "2026-11-30T18:03:21+00:00",
+   "input_tokens": 38536,
+   "output_tokens": 2146,
    "truncated": false,
    "error": null,
    "page_kind": "project_list",
@@ -1168,7 +1168,7 @@
     {
      "title": "Continuous-Domain Phase Retrieval in Dimension One",
      "lab_acronym": null,
-     "summary": "Studies phase retrieval for one-dimensional signals formulated in the continuous domain. The page gives only the title and a supervisor.",
+     "summary": "The project addresses continuous-domain phase retrieval for one-dimensional signals. The page gives only the title and supervisor.",
      "project_types": [
       "semester_master",
       "semester_bachelor"
@@ -1189,7 +1189,7 @@
     {
      "title": "Training Complex-Valued Denoisers for Phase Retrieval",
      "lab_acronym": null,
-     "summary": "Concerns training complex-valued denoising networks for use in phase retrieval. The page gives only the title and supervisors.",
+     "summary": "The project concerns training complex-valued denoisers to be used within phase retrieval methods.",
      "project_types": [
       "semester_master"
      ],
@@ -1210,15 +1210,15 @@
     {
      "title": "Exploring Global Youth Art Through AI: A Semantic Analysis of the IMAJ Collection",
      "lab_acronym": null,
-     "summary": "Aims at a semantic analysis of the IMAJ youth art drawing collection using AI methods. The page gives only the title and supervisors.",
+     "summary": "The project proposes a semantic analysis of the IMAJ youth art drawing collection using AI methods.",
      "project_types": [
       "semester_master",
       "semester_bachelor"
      ],
      "domains": [
-      "artificial intelligence",
-      "image analysis",
-      "cultural heritage"
+      "machine learning",
+      "digital humanities",
+      "image analysis"
      ],
      "skills": [],
      "language": "EN",
@@ -1232,15 +1232,15 @@
     {
      "title": "High-Dimensional Gaussian Sampling: Cholesky versus Markov",
      "lab_acronym": null,
-     "summary": "Compares Cholesky-based and Markov-based approaches for sampling high-dimensional Gaussian distributions. The page gives only the title and a supervisor.",
+     "summary": "The project compares Cholesky-based and Markov-chain-based approaches for sampling from high-dimensional Gaussian distributions.",
      "project_types": [
       "semester_master",
       "master_thesis"
      ],
      "domains": [
-      "statistics",
-      "numerical methods",
-      "bayesian inference"
+      "statistical computing",
+      "bayesian inference",
+      "numerical methods"
      ],
      "skills": [],
      "language": "EN",
@@ -1253,13 +1253,13 @@
     {
      "title": "Sampling from Learned Regularizers",
      "lab_acronym": null,
-     "summary": "Concerns sampling from priors defined by learned regularizers for inverse problems. The page gives only the title and supervisors.",
+     "summary": "The project studies sampling methods based on learned regularizers for imaging inverse problems. The page gives only the title and supervisors.",
      "project_types": [
       "semester_master"
      ],
      "domains": [
       "inverse problems",
-      "machine learning",
+      "deep learning",
       "image reconstruction"
      ],
      "skills": [],
@@ -1275,7 +1275,7 @@
     {
      "title": "Analysis of dendritic spine changes using deep-learning encoding in a latent space",
      "lab_acronym": null,
-     "summary": "Analyses changes in dendritic spines using deep-learning encoding in a latent space. The page gives only the title and supervisors.",
+     "summary": "The project analyses changes in dendritic spines using deep-learning encoding in a latent space.",
      "project_types": [
       "semester_master",
       "master_thesis"
@@ -1297,7 +1297,7 @@
     {
      "title": "Automated image analysis of tau fibrils in the human Alzheimer's disease brain",
      "lab_acronym": null,
-     "summary": "Develops automated image analysis of tau fibrils in human Alzheimer's disease brain tissue. The page gives only the title and supervisors.",
+     "summary": "The project develops automated image analysis of tau fibrils in human Alzheimer's disease brain tissue.",
      "project_types": [
       "semester_master"
      ],
@@ -1319,16 +1319,16 @@
   },
   "https://biorob2.epfl.ch/pages/projects/index.php?keyword=32": {
    "key": {
-    "content_hash": "02eb85780f52a84aed50dd27d692600f62d725b838348d954eaa6cf51cab98a0",
+    "content_hash": "a85551ef21329d60dfc175132caa6efcc3d428ee20d40ff91f5a1a08273d9018",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "sti-biorob"
    ],
-   "extracted_at": "2026-11-24T09:28:46+00:00",
-   "input_tokens": 14164,
-   "output_tokens": 3135,
+   "extracted_at": "2026-11-30T18:03:30+00:00",
+   "input_tokens": 13727,
+   "output_tokens": 3162,
    "truncated": false,
    "error": null,
    "page_kind": "project_list",
@@ -1337,15 +1337,15 @@
     {
      "title": "Spine motion replication",
      "lab_acronym": null,
-     "summary": "Replicate the spine motion and degrees of freedom of quadruped animals with fewer actuators, reducing weight, bulk and mechanical complexity. The work is mainly software.",
+     "summary": "Replicate the spine motion and degrees of freedom of quadruped animals with fewer actuators than a conventional multi-motor design. The work is mainly software-based.",
      "project_types": [
       "semester_bachelor",
       "semester_master"
      ],
      "domains": [
       "quadruped locomotion",
-      "bio-inspired robotics",
-      "machine learning"
+      "bio-inspiration",
+      "robotics"
      ],
      "skills": [
       "Python"
@@ -1358,14 +1358,14 @@
     {
      "title": "Modeling zebrafish sensorimotor integration using simulation and robots",
      "lab_acronym": null,
-     "summary": "Study and model zebrafish sensorimotor integration through neuromechanical simulation and the ZBot fishlike robot, in collaboration with Duke University. Possible directions include a new simulation framework, deep reinforcement learning for sensorimotor circuits, visually guided behaviors, and programming ZBot.",
+     "summary": "Model zebrafish sensorimotor integration through neuromechanical simulation and the ZBot fishlike robot, in collaboration with Duke University. Possible directions include deep reinforcement learning for sensory-motor circuits and visually guided behaviors.",
      "project_types": [
       "master_thesis"
      ],
      "domains": [
       "computational neuroscience",
       "robotics",
-      "neuromechanical simulation"
+      "biomimicry"
      ],
      "skills": [],
      "language": "EN",
@@ -1376,7 +1376,7 @@
     {
      "title": "Firmware development for ENVIROBOT",
      "lab_acronym": null,
-     "summary": "Continue the development of ENVIROBOT by adapting the existing firmware to a new generation of electronic boards and extending it with new functionality on the new platform.",
+     "summary": "Continue the development of ENVIROBOT by adapting its existing firmware to a new electronic board and adding new functionality on the new platform.",
      "project_types": [
       "semester_bachelor",
       "semester_master"
@@ -1389,8 +1389,8 @@
      "skills": [
       "C",
       "C++",
-      "embedded development",
       "STM32",
+      "embedded development",
       "digital electronics"
      ],
      "language": "EN",
@@ -1401,19 +1401,18 @@
     {
      "title": "Paleorobotics of Armored Tail Strikes: Simulation, Compliance, and Energy Dissipation in Extinct Mammalian Weapons",
      "lab_acronym": null,
-     "summary": "Use paleorobotics to test whether extinct armored mammals could generate powerful tail-club strikes, by building MuJoCo and SIMM/OpenSim-type models of a tendon-driven tail and mapping how strike energy is transferred and absorbed. Optional work includes a biomimetic carapace and a tendon-driven tail prototype. The project is split between EPFL and University of Zurich.",
+     "summary": "Use paleorobotics to test whether extinct armored mammals could generate powerful tail-club strikes, by building MuJoCo and OpenSim-type models of a tendon-driven tail and analysing how compliance and soft tissue affect impact energy. Optional work includes a biomimetic carapace and a robotic tail prototype.",
      "project_types": [
       "master_thesis"
      ],
      "domains": [
       "paleorobotics",
       "biomechanics",
-      "soft robotics"
+      "biomimicry"
      ],
      "skills": [
       "MuJoCo",
-      "OpenSim",
-      "SIMM"
+      "OpenSim"
      ],
      "language": "EN",
      "supervisors": [
@@ -1426,21 +1425,21 @@
     {
      "title": "Radio communication module on 169.4 MHz",
      "lab_acronym": null,
-     "summary": "Finalise a prototype bidirectional serial link based on a CC1120 radio chip at 169.4 MHz, by redesigning the PCBs, improving communication software and stability, adding a simple user interface on the microcontroller, and adding flow control on the robot side.",
+     "summary": "Finalise a prototype bidirectional serial link based on a CC1120 radio chip at 169.4 MHz, including redesigned PCBs, more stable communication software, a simple microcontroller user interface and flow control.",
      "project_types": [
       "semester_bachelor",
       "semester_master"
      ],
      "domains": [
+      "wireless communication",
       "embedded systems",
-      "radio communication",
       "electronics"
      ],
      "skills": [
       "C",
       "PCB design",
       "UART",
-      "communication protocols"
+      "flow control"
      ],
      "language": "EN",
      "supervisors": [],
@@ -1450,21 +1449,19 @@
     {
      "title": "Robotic paleontology: tail strike defense",
      "lab_acronym": null,
-     "summary": "Design and build a life-sized robotic tail based on a dinosaur or Glyptodont club tail to measure the impact force and velocity of tail strikes, using bone-like material reproductions from fossils. Experiments take place at Empa Dübendorf.",
+     "summary": "Design and build a life-sized robotic tail to measure the impact force and velocity of a dinosaur-like club-tail strike, using fossil-based bone-like material and experiments at Empa Dübendorf.",
      "project_types": [
       "master_thesis"
      ],
      "domains": [
       "paleorobotics",
-      "biomimetics",
-      "mechanical design"
+      "biomimicry",
+      "mechanical engineering"
      ],
      "skills": [
       "3D modeling",
       "microcontroller programming",
-      "motion control",
-      "data analysis",
-      "statistical tools"
+      "statistical data analysis"
      ],
      "language": "EN",
      "supervisors": [
@@ -1475,39 +1472,16 @@
      "academic_period": null
     },
     {
-     "title": "User-Centric Multimodal Interaction for Assistive Robotic Environments",
-     "lab_acronym": null,
-     "summary": "Study the everyday challenges of wheelchair users and investigate how multiple interfaces (markerless body-language tracking, LLM/VLM natural-language control, tablet interface) can provide accessible control of mobile robotic furniture. The student can further develop or evaluate one interaction modality.",
-     "project_types": [
-      "semester_bachelor",
-      "semester_master"
-     ],
-     "domains": [
-      "assistive robotics",
-      "human-robot interaction",
-      "rehabilitation"
-     ],
-     "skills": [
-      "C++",
-      "Python",
-      "rapid prototyping"
-     ],
-     "language": "EN",
-     "supervisors": [],
-     "status": "available",
-     "academic_period": "Spring 2027"
-    },
-    {
      "title": "Mobile Manipulation of Assistive Robotic Furniture",
      "lab_acronym": null,
-     "summary": "Integrate robotic arms with a mobile robotic furniture platform and develop a whole-body controller so that a mobile manipulator can fetch objects for a wheelchair user, such as bringing a cup of water, in simulation (MuJoCo) and on the real robot.",
+     "summary": "Integrate robotic arms with mobile robotic furniture and develop a whole-body controller so that a mobile manipulator can fetch objects for wheelchair users, from voice request to grasp and delivery, in simulation and on real hardware.",
      "project_types": [
       "master_thesis"
      ],
      "domains": [
       "mobile manipulation",
       "assistive robotics",
-      "robot control"
+      "human-robot interaction"
      ],
      "skills": [
       "ROS 2",
@@ -1519,8 +1493,33 @@
      ],
      "language": "EN",
      "supervisors": [
-      "Lixuan Tang"
+      "Lixuan Tang",
+      "Alexander Schuessler"
      ],
+     "status": "available",
+     "academic_period": "Spring 2027"
+    },
+    {
+     "title": "User-Centric Multimodal Interaction for Assistive Robotic Environments",
+     "lab_acronym": null,
+     "summary": "Study the everyday challenges and interaction needs of wheelchair users and investigate how multiple interfaces (body-language, natural language, tablet) can give accessible control of robotic furniture. The student can then develop or evaluate one interaction modality.",
+     "project_types": [
+      "semester_bachelor",
+      "semester_master"
+     ],
+     "domains": [
+      "assistive technology",
+      "human-robot interaction",
+      "user-centric design"
+     ],
+     "skills": [
+      "C++",
+      "Python",
+      "rapid prototyping",
+      "user studies"
+     ],
+     "language": "EN",
+     "supervisors": [],
      "status": "available",
      "academic_period": "Spring 2027"
     }
@@ -1878,54 +1877,36 @@
    "page_updated_at": null,
    "projects": []
   },
-  "https://datascience.ch/domains/engineering-topic": {
-   "key": {
-    "content_hash": "eeee2ae9b593b14ce1a8d5fab902fa37fc110a44cce4c87a3f5fdd59f7c5c56f",
-    "prompt": "extract_v3:51fd7149",
-    "engine": "claude-code:haiku"
-   },
-   "lab_ids": [
-    "ent-sdsc-ge"
-   ],
-   "extracted_at": "2026-11-24T09:29:46+00:00",
-   "input_tokens": 5135,
-   "output_tokens": 237,
-   "truncated": false,
-   "error": null,
-   "page_kind": "no_projects",
-   "page_updated_at": null,
-   "projects": []
-  },
   "https://datascience.ch/projects": {
    "key": {
-    "content_hash": "070a404172becc628e29f97c6129055494df71b239b005463bd1b8b38e06c6dd",
+    "content_hash": "e654e612ea0d1ff46b63bf5dc185e89d2d15c90195ac27f9cf89bcae739a21c6",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "ent-sdsc-ge"
    ],
-   "extracted_at": "2026-11-24T09:29:51+00:00",
-   "input_tokens": 5261,
-   "output_tokens": 300,
+   "extracted_at": "2026-11-30T18:03:42+00:00",
+   "input_tokens": 4789,
+   "output_tokens": 337,
    "truncated": false,
    "error": null,
    "page_kind": "no_projects",
    "page_updated_at": null,
    "projects": []
   },
-  "https://datascience.ch/projects/aicades": {
+  "https://datascience.ch/projects/phenomix": {
    "key": {
-    "content_hash": "67bcc149a123f6c0cb7e0e1516b1ee2d039dbd54af68bf9da249293dc837a71e",
+    "content_hash": "d7eff199160050ceafeda41de326eee48c897e3c4518ca18542fe1d5ab371588",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "ent-sdsc-ge"
    ],
-   "extracted_at": "2026-11-24T09:29:57+00:00",
-   "input_tokens": 7542,
-   "output_tokens": 324,
+   "extracted_at": "2026-11-30T18:03:45+00:00",
+   "input_tokens": 7293,
+   "output_tokens": 239,
    "truncated": false,
    "error": null,
    "page_kind": "no_projects",
@@ -1934,25 +1915,46 @@
   },
   "https://datascience.ch/students-projects/": {
    "key": {
-    "content_hash": "b06fc77725a8e2662dc41fcec6f37a18a441cf15c7da67f88a053f286c56e24d",
+    "content_hash": "518bf92648d83a70dc7e30c7528b26c59e2a94d182387aa2027e411d413d9f2a",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "ent-sdsc-ge"
    ],
-   "extracted_at": "2026-11-24T09:30:03+00:00",
-   "input_tokens": 10090,
-   "output_tokens": 3713,
+   "extracted_at": "2026-11-30T18:03:47+00:00",
+   "input_tokens": 10369,
+   "output_tokens": 3036,
    "truncated": false,
    "error": null,
    "page_kind": "project_list",
    "page_updated_at": null,
    "projects": [
     {
+     "title": "Bayesian Assessment of Campaign Promises by Members of the Swiss Parliament",
+     "lab_acronym": null,
+     "summary": "The project applies Bayesian methods and natural language processing to assess whether campaign promises made by Swiss parliament members are fulfilled. It concerns political discourse analysis.",
+     "project_types": [],
+     "domains": [
+      "natural language processing",
+      "political science",
+      "bayesian methods"
+     ],
+     "skills": [],
+     "language": "EN",
+     "supervisors": [
+      "Yingqiang Gao",
+      "Yifei Yuan",
+      "Luis Salamanca",
+      "Guillaume Obozinski"
+     ],
+     "status": "available",
+     "academic_period": null
+    },
+    {
      "title": "Semester Project or Master Thesis: Flow Matching for Imaging Inverse Problems with Nonlinear Forward Operators",
      "lab_acronym": null,
-     "summary": "Develop flow matching generative models to solve imaging inverse problems with nonlinear forward operators. The work is aimed at image reconstruction.",
+     "summary": "The project studies flow matching generative models for solving imaging inverse problems with nonlinear forward operators, for image reconstruction.",
      "project_types": [
       "semester_bachelor",
       "semester_master",
@@ -1961,8 +1963,7 @@
      "domains": [
       "computational imaging",
       "generative ai",
-      "machine learning",
-      "inverse problems"
+      "machine learning"
      ],
      "skills": [],
      "language": "EN",
@@ -1973,49 +1974,9 @@
      "academic_period": null
     },
     {
-     "title": "AI and Agentic Driven Generation of State-of-the-Art Branch Predictors",
-     "lab_acronym": null,
-     "summary": "Use AI and agentic methods to automatically generate state-of-the-art branch predictors for processors.",
-     "project_types": [],
-     "domains": [
-      "computer architecture",
-      "machine learning",
-      "agentic ai"
-     ],
-     "skills": [],
-     "language": "EN",
-     "supervisors": [
-      "Luis Salamanca"
-     ],
-     "status": "available",
-     "academic_period": null
-    },
-    {
-     "title": "Synthetic Data Generation and Quality Assessment for the Mountain Biodiversity Knowledge Graph",
-     "lab_acronym": null,
-     "summary": "Generate synthetic data for the Mountain Biodiversity Knowledge Graph and assess the quality of that data. The work applies NLP methods.",
-     "project_types": [],
-     "domains": [
-      "natural language processing",
-      "knowledge graphs",
-      "biodiversity",
-      "synthetic data"
-     ],
-     "skills": [],
-     "language": "EN",
-     "supervisors": [
-      "Anisia Katinskaia",
-      "Carl Remlinger",
-      "Yousra El-Bachir",
-      "Luis Salamanca"
-     ],
-     "status": "available",
-     "academic_period": null
-    },
-    {
      "title": "Learning Atmospheric Similarity for Retrieval-Augmented Weather Forecasting",
      "lab_acronym": null,
-     "summary": "Learn atmospheric similarity to retrieve relevant past states for retrieval-augmented weather forecasting.",
+     "summary": "The project investigates learning atmospheric similarity to support retrieval-augmented weather forecasting models.",
      "project_types": [],
      "domains": [
       "weather forecasting",
@@ -2031,12 +1992,12 @@
     {
      "title": "Post-Training Quantization of Weather Foundation Models: Attention Quantization and Long-Rollout Calibration",
      "lab_acronym": null,
-     "summary": "Apply post-training quantization to weather foundation models, focusing on attention quantization and calibration over long rollouts.",
+     "summary": "The project explores post-training quantization of weather foundation models, focusing on attention quantization and calibration for long autoregressive rollouts.",
      "project_types": [],
      "domains": [
-      "weather forecasting",
+      "weather and climate modeling",
       "deep learning",
-      "model compression"
+      "model quantization"
      ],
      "skills": [],
      "language": "EN",
@@ -2049,42 +2010,22 @@
     {
      "title": "MSc thesis: Uncertainty-aware deep learning for large-scale mapping of mass movements using SAR interferometry",
      "lab_acronym": null,
-     "summary": "Develop uncertainty-aware deep learning to map mass movements at large scale from SAR interferometry data.",
+     "summary": "The thesis develops uncertainty-aware deep learning methods to map mass movements at large scale from SAR interferometry data.",
      "project_types": [
       "master_thesis"
      ],
      "domains": [
       "remote sensing",
-      "deep learning",
-      "natural hazards",
-      "uncertainty estimation"
+      "geospatial machine learning",
+      "natural hazards"
      ],
-     "skills": [],
+     "skills": [
+      "SAR interferometry",
+      "deep learning"
+     ],
      "language": "EN",
      "supervisors": [
       "Michele Volpi"
-     ],
-     "status": "available",
-     "academic_period": null
-    },
-    {
-     "title": "MSc thesis: Evaluating explainable machine learning tools for understanding greenhouse gas flux time series",
-     "lab_acronym": null,
-     "summary": "Evaluate explainable machine learning tools for interpreting greenhouse gas flux time series.",
-     "project_types": [
-      "master_thesis"
-     ],
-     "domains": [
-      "explainable ai",
-      "machine learning",
-      "climate",
-      "time series"
-     ],
-     "skills": [],
-     "language": "EN",
-     "supervisors": [
-      "Michele Volpi",
-      "Quentin Duchemin"
      ],
      "status": "available",
      "academic_period": null
@@ -4980,36 +4921,36 @@
   },
   "https://www.epfl.ch/labs/alchemy/available-projects/": {
    "key": {
-    "content_hash": "c47f4ae1e339c1c969f03fa7bc745f869f859057bbd3fea4c69e74b426610a3f",
+    "content_hash": "d8718ce77bfd8b56766b4636a49daafd6d7eb896d4936da7b44f7cc956708d38",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "sti-alchemy"
    ],
-   "extracted_at": "2026-11-24T09:52:48+00:00",
-   "input_tokens": 5078,
-   "output_tokens": 2046,
+   "extracted_at": "2026-11-30T18:03:59+00:00",
+   "input_tokens": 4701,
+   "output_tokens": 1755,
    "truncated": false,
    "error": null,
    "page_kind": "project_list",
    "page_updated_at": "2026-11-12",
    "projects": [
     {
-     "title": "Joint Master's Thesis with Empa – Spring 2027",
+     "title": "Joint Master's Thesis with Empa",
      "lab_acronym": null,
-     "summary": "A joint Master's thesis opening with Dr. Michael Stuer at Empa. The details are in a PDF on the page, and the work and supervision will mainly take place at Empa.",
+     "summary": "A joint master's thesis opening with Empa, supervised by Dr. Michael Stuer, with the work conducted primarily at Empa. Details are given in a linked PDF document.",
      "project_types": [
       "master_thesis"
      ],
      "domains": [
-      "materials chemistry",
-      "materials science"
+      "materials science",
+      "chemistry of materials"
      ],
      "skills": [],
      "language": "EN",
      "supervisors": [
-      "Dr. Michael Stuer"
+      "Michael Stuer"
      ],
      "status": "available",
      "academic_period": "Spring 2027"
@@ -5017,7 +4958,7 @@
     {
      "title": "Characterization of bone-tissue scaffolds",
      "lab_acronym": null,
-     "summary": "Explore the mineralization of hydrogels printed via tomographic volumetric additive manufacturing (TVAM) or digital light processing (DLP) printing, for bone-tissue scaffolds.",
+     "summary": "Explore the mineralization of hydrogels printed via tomographic volumetric additive manufacturing (TVAM) or digital light processing (DLP) printing, as bone-tissue scaffolds.",
      "project_types": [
       "semester_master",
       "master_thesis"
@@ -5034,7 +4975,7 @@
      "language": "EN",
      "supervisors": [
       "Mathilde Maillard",
-      "Prof. Yee"
+      "Yee"
      ],
      "status": "available",
      "academic_period": "Spring 2027"
@@ -5049,8 +4990,7 @@
      ],
      "domains": [
       "additive manufacturing",
-      "metal printing",
-      "materials chemistry"
+      "metal processing"
      ],
      "skills": [
       "wet chemistry lab experience",
@@ -5059,7 +4999,7 @@
      "language": "EN",
      "supervisors": [
       "Yiming Ji",
-      "Prof. Yee"
+      "Yee"
      ],
      "status": "available",
      "academic_period": "Spring 2027"
@@ -5073,18 +5013,17 @@
       "master_thesis"
      ],
      "domains": [
-      "metal fabrication",
-      "polymer-derived ceramics",
+      "metal processing",
+      "polymer-derived materials",
       "sustainable manufacturing"
      ],
      "skills": [
-      "wet lab experience (required for ALCHEMY master projects)",
       "materials characterization (bonus)"
      ],
      "language": "EN",
      "supervisors": [
       "Qingchuan Song",
-      "Prof. Yee"
+      "Yee"
      ],
      "status": "available",
      "academic_period": "Spring 2027"
@@ -5092,24 +5031,22 @@
     {
      "title": "Double network semicrystalline polymers",
      "lab_acronym": null,
-     "summary": "Develop double network polymers based on ring-opening metathesis polymerization (ROMP).",
+     "summary": "Develop double network polymers based on ring opening metathesis polymerization.",
      "project_types": [
       "semester_master",
       "master_thesis"
      ],
      "domains": [
       "polymer chemistry",
-      "polymers",
-      "materials chemistry"
+      "polymer materials"
      ],
      "skills": [
-      "wet lab experience (required for ALCHEMY master projects)",
       "materials characterization (bonus)"
      ],
      "language": "EN",
      "supervisors": [
       "Luca Orlandi",
-      "Prof. Yee"
+      "Yee"
      ],
      "status": "available",
      "academic_period": "Spring 2027"
@@ -7838,76 +7775,73 @@
   },
   "https://www.epfl.ch/labs/change/student-projects/": {
    "key": {
-    "content_hash": "1bb6c49f00595892b9649fb203601f4834d27857cebd6ca77a56f98466143a76",
+    "content_hash": "255d8d99c8208c1d75ccf38b1e7632b113dc7727e271e60a0453798af6d58a8d",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "enac-change"
    ],
-   "extracted_at": "2026-11-24T11:23:13+00:00",
-   "input_tokens": 9276,
-   "output_tokens": 3737,
+   "extracted_at": "2026-11-30T18:04:06+00:00",
+   "input_tokens": 9790,
+   "output_tokens": 3273,
    "truncated": false,
    "error": null,
    "page_kind": "project_list",
    "page_updated_at": null,
    "projects": [
     {
-     "title": "Project 1: Soil formation and sediment transport (semester project)",
+     "title": "Soil formation and sediment transport (semester project)",
      "lab_acronym": null,
-     "summary": "Examines how soil formation and depth-dependent sediment transport interact to control soil thickness and hillslope morphology over geologic timescales.",
+     "summary": "Examines how soil formation and depth-dependent sediment transport interact to control soil thickness and hillslope morphology over geologic timescales, using landscape evolution modelling.",
      "project_types": [
       "semester_bachelor",
       "semester_master"
      ],
      "domains": [
+      "earth surface processes",
       "geomorphology",
-      "landscape evolution",
-      "soil science"
+      "soil science",
+      "landscape evolution modeling"
      ],
      "skills": [],
      "language": "EN",
-     "supervisors": [
-      "Sara Bonetti",
-      "Benjamin Kargère"
-     ],
+     "supervisors": [],
      "status": "available",
      "academic_period": null
     },
     {
-     "title": "Project 1: Nonlinear and nonlocal sediment transport in steep mountainous landscapes (master thesis)",
+     "title": "Nonlinear and nonlocal sediment transport in steep mountainous landscapes (master thesis)",
      "lab_acronym": null,
-     "summary": "Explores nonlinear and nonlocal sediment transport in steep terrain through 1D and 2D simulations with far-from-equilibrium transport laws, and their effects on erosion rates, hillslope morphology and long-term landscape evolution.",
+     "summary": "Explores how nonlinear and nonlocal sediment transport processes shape steep mountainous landscapes through 1D and 2D simulations with far-from-equilibrium transport laws, assessing effects on erosion rates, hillslope morphology and long-term landscape evolution.",
      "project_types": [
       "master_thesis"
      ],
      "domains": [
+      "earth surface processes",
       "geomorphology",
-      "landscape evolution",
-      "numerical modelling"
+      "numerical modeling",
+      "landscape evolution modeling"
      ],
      "skills": [],
      "language": "EN",
-     "supervisors": [
-      "Sara Bonetti",
-      "Benjamin Kargère"
-     ],
+     "supervisors": [],
      "status": "available",
      "academic_period": null
     },
     {
-     "title": "Project 2: Rainfall, surface water and landscape evolution (semester project)",
+     "title": "Landscape evolution with more realistic surface water flow (semester project)",
      "lab_acronym": null,
-     "summary": "Learn landscape evolution modelling and run simulations with an efficient surface-water solver, comparing predicted river widths with river widths measured from digital elevation models using GIS, then tuning model parameters to reproduce observed landscape properties.",
+     "summary": "The student learns the basics of landscape evolution modelling, runs simulations with a new efficient solver for surface water flow, and compares predicted river widths with measurements from digital elevation models using GIS.",
      "project_types": [
       "semester_bachelor",
       "semester_master"
      ],
      "domains": [
-      "landscape evolution",
+      "landscape evolution modeling",
       "hydrology",
-      "geomorphology"
+      "geomorphology",
+      "gis"
      ],
      "skills": [
       "GIS",
@@ -7922,15 +7856,15 @@
      "academic_period": null
     },
     {
-     "title": "Project 2: Rainfall variability and river network evolution (master thesis)",
+     "title": "Effects of rainfall variability on landscape morphology and river networks (master thesis)",
      "lab_acronym": null,
-     "summary": "Investigates how the intensity and duration of short-term rainfall variability, with intense storms separated by dry periods, influence river network formation and long-term topographic evolution.",
+     "summary": "Examines how rainfall intensity and duration variability influence river network formation and long-term topographic evolution in a landscape evolution model with time-varying rainfall.",
      "project_types": [
       "master_thesis"
      ],
      "domains": [
+      "landscape evolution modeling",
       "hydrology",
-      "landscape evolution",
       "geomorphology"
      ],
      "skills": [],
@@ -7945,17 +7879,18 @@
     {
      "title": "Reconstructing long-term river organic carbon dynamics using machine learning",
      "lab_acronym": null,
-     "summary": "Uses an existing dataset of 53 catchments to reconstruct river total organic carbon time series from sparse observations with machine learning (LSTM, random forest and seasonal regression), and to assess long-term trends.",
+     "summary": "Uses an existing dataset of 53 catchments to reconstruct river total organic carbon time series from sparse observations with LSTM, seasonal regression and random forest models, and compares the resulting long-term trends with those from observations.",
      "project_types": [],
      "domains": [
-      "hydrology",
       "machine learning",
-      "water quality"
+      "hydrology",
+      "water quality",
+      "environmental time series"
      ],
      "skills": [
       "Programming",
-      "environmental time-series processing",
-      "machine learning"
+      "time-series processing",
+      "machine learning (advantage)"
      ],
      "language": "EN",
      "supervisors": [
@@ -7966,9 +7901,9 @@
      "academic_period": null
     },
     {
-     "title": "Soil erosion and deposition effects on carbon and vegetation across climates and ecosystems: a multi-site modeling study (PDM and semester project)",
+     "title": "Soil erosion and deposition effects on carbon and vegetation across climates and ecosystems: a multi-site modeling study",
      "lab_acronym": null,
-     "summary": "Applies the 1D T&C-BG-Erosion ecohydrological model at multiple sites along a climatic gradient to assess how erosion and deposition affect soil organic carbon, nutrients and vegetation productivity across climates and ecosystems.",
+     "summary": "Applies the 1D T&C-BG-Erosion ecohydrological model at multiple sites along a climatic gradient to assess how soil erosion and deposition affect soil organic carbon, nutrients and vegetation productivity across climates and ecosystems.",
      "project_types": [
       "master_thesis",
       "semester_bachelor",
@@ -7977,16 +7912,40 @@
      "domains": [
       "ecohydrology",
       "soil science",
-      "carbon cycle"
+      "carbon cycle",
+      "ecosystem modeling"
      ],
      "skills": [
-      "MATLAB",
-      "Python"
+      "MATLAB or Python"
      ],
      "language": "EN",
      "supervisors": [
       "Sara Bonetti",
-      "Concetta D’Amato"
+      "Concetta D'Amato"
+     ],
+     "status": "available",
+     "academic_period": null
+    },
+    {
+     "title": "Generative AI for rainfall infiltration: fast emulators that know what they do not know",
+     "lab_acronym": null,
+     "summary": "Develops and benchmarks generative neural emulators of soil water infiltration governed by the Richards equation, comparing them with standard single-output networks for representing variability, mass conservation and error build-up over multiple time steps.",
+     "project_types": [],
+     "domains": [
+      "machine learning",
+      "generative models",
+      "hydrology",
+      "soil physics"
+     ],
+     "skills": [
+      "Python",
+      "PyTorch or JAX (advantage)",
+      "numerical modelling (advantage)"
+     ],
+     "language": "EN",
+     "supervisors": [
+      "Sara Bonetti",
+      "Milad Panahi"
      ],
      "status": "available",
      "academic_period": null
@@ -7994,16 +7953,17 @@
     {
      "title": "Cover crops as an adaptation strategy: designing future climate and management scenarios",
      "lab_acronym": null,
-     "summary": "Identifies combinations of irrigation and management under future climate scenarios that keep cover crops beneficial for both crop yield and soil organic carbon, by running the T&C-crop model at existing sites.",
+     "summary": "Designs future climate and management scenarios combining reduced water availability with cover-crop options, runs crop simulations at existing sites under CMIP6 projections, and identifies conditions where cover crops remain beneficial for yield and soil organic carbon.",
      "project_types": [],
      "domains": [
-      "agronomy",
+      "agricultural hydrology",
       "climate adaptation",
-      "soil carbon"
+      "soil carbon",
+      "crop modeling"
      ],
      "skills": [
-      "MATLAB",
-      "Python"
+      "MATLAB or Python",
+      "hydrology, soil science or ecology background (advantage)"
      ],
      "language": "EN",
      "supervisors": [
@@ -8014,17 +7974,19 @@
      "academic_period": null
     },
     {
-     "title": "Thirsty computing: Scenario planning for data centre water risk (Project at IMD Business School)",
+     "title": "Thirsty computing: Scenario planning for data centre water risk (IMD Business School)",
      "lab_acronym": null,
-     "summary": "Builds a scenario-based framework to assess water-related risk for data centre portfolios under climate and demand uncertainty, comparing planning strategies under hydroclimatic and water-supply scenarios.",
+     "summary": "Contributes to a scenario-based framework assessing water-related risk for data centre portfolios under climate and demand uncertainty, developing hydroclimatic and water-supply scenarios for selected regions and comparing planning strategies. Carried out in collaboration with IMD Business School.",
      "project_types": [],
      "domains": [
       "water risk",
-      "risk assessment",
-      "climate adaptation"
+      "hydroclimatic scenarios",
+      "environmental engineering",
+      "decision analysis"
      ],
      "skills": [
-      "Python"
+      "Python",
+      "data integration"
      ],
      "language": "EN",
      "supervisors": [
@@ -8121,90 +8083,39 @@
   },
   "https://www.epfl.ch/labs/chemina/join-us/": {
    "key": {
-    "content_hash": "c21c8984d38f435516dc2f70f42ad2b82520c64ea998f161ac8ac5d7aa72dcc3",
+    "content_hash": "73c6761bfdfe045ca386364e3cf11630d2d45a8a6b092233524bf252bacd6c1c",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "sti-chemina"
    ],
-   "extracted_at": "2026-11-24T09:56:49+00:00",
-   "input_tokens": 5138,
-   "output_tokens": 1571,
+   "extracted_at": "2026-11-30T18:04:19+00:00",
+   "input_tokens": 4954,
+   "output_tokens": 1507,
    "truncated": false,
    "error": null,
    "page_kind": "project_list",
    "page_updated_at": null,
    "projects": [
     {
-     "title": "Nanostructured DNA-Protein Architectures for Biosensing",
-     "lab_acronym": null,
-     "summary": "Design structural DNA-protein architectures for sensitive detection of biomarker targets. The student screens architecture designs and characterizes their functional interactions using optical readout methods.",
-     "project_types": [
-      "semester_bachelor",
-      "semester_master"
-     ],
-     "domains": [
-      "biosensing",
-      "nanotechnology",
-      "dna nanotechnology",
-      "optical spectroscopy"
-     ],
-     "skills": [
-      "bioanalytical assays",
-      "optical spectroscopy",
-      "data analysis"
-     ],
-     "language": "EN",
-     "supervisors": [
-      "Dr. Wei Shan (Helen) Tan"
-     ],
-     "status": "available",
-     "academic_period": "Spring 2027"
-    },
-    {
-     "title": "Bioconjugation Strategies for Functional Molecular Probes",
-     "lab_acronym": null,
-     "summary": "Optimize bioconjugation reaction conditions to obtain controlled stoichiometry in DNA-protein conjugates used for biomolecular sensing. The student works on protein biochemistry, molecular characterization and gel electrophoresis.",
-     "project_types": [
-      "semester_bachelor",
-      "semester_master"
-     ],
-     "domains": [
-      "chemical biology",
-      "bioconjugation",
-      "biosensing",
-      "analytical chemistry"
-     ],
-     "skills": [
-      "protein biochemistry",
-      "gel electrophoresis",
-      "molecular characterization"
-     ],
-     "language": "EN",
-     "supervisors": [
-      "Dr. Wei Shan (Helen) Tan"
-     ],
-     "status": "available",
-     "academic_period": "Spring 2027"
-    },
-    {
      "title": "DNA Nanotechnology for Spatial Biochemical Sensing",
      "lab_acronym": null,
-     "summary": "Engineer custom DNA molecular switches for localized biochemical monitoring and characterize their responsiveness with fluorescence-based assays.",
+     "summary": "Design and evaluate functional DNA constructs for localized biochemical monitoring, including engineering custom molecular switches and characterizing their responsiveness with fluorescence-based assays.",
      "project_types": [
       "semester_bachelor",
       "semester_master"
      ],
      "domains": [
-      "nucleic acid nanotechnology",
+      "nanotechnology",
       "biosensing",
-      "fluorescence spectroscopy",
-      "computational molecular design"
+      "dna nanotechnology",
+      "fluorescence spectroscopy"
      ],
      "skills": [
-      "fluorescence spectroscopy",
+      "nucleic acid nanotechnology",
       "computational molecular design",
+      "fluorescence spectroscopy",
       "quantitative data analysis"
      ],
      "language": "EN",
@@ -8217,7 +8128,7 @@
     {
      "title": "Neurotransmitter Sensing using Organic Transistors",
      "lab_acronym": null,
-     "summary": "Build new designs and configurations of organic electrochemical transistors (OECTs) to measure neurotransmitters for biosensing and neurotechnology applications.",
+     "summary": "Build new designs and configurations of organic electrochemical transistor (OECT) biosensors to measure important neurotransmitters.",
      "project_types": [
       "master_thesis"
      ],
@@ -8236,6 +8147,59 @@
      ],
      "status": "available",
      "academic_period": "Fall 2026"
+    },
+    {
+     "title": "Microfluidic Setup for Neurotransmitter Sensing Using Field-Effect Transistors (FETs)",
+     "lab_acronym": null,
+     "summary": "Develop a dedicated microfluidic setup integrated with field-effect transistor sensors for simultaneous, multiplexed detection of several neurotransmitters.",
+     "project_types": [
+      "master_thesis"
+     ],
+     "domains": [
+      "biosensors",
+      "microfluidics",
+      "microfabrication",
+      "neurotechnology"
+     ],
+     "skills": [
+      "microfabrication",
+      "cleanroom processing",
+      "device fabrication"
+     ],
+     "language": "EN",
+     "supervisors": [
+      "Sandra Hernández Escobar"
+     ],
+     "status": "available",
+     "academic_period": "Spring or Fall Semester 2027"
+    },
+    {
+     "title": "Comparison of surface functionalization strategies for nanopipette aptamer-based biosensors",
+     "lab_acronym": null,
+     "summary": "Compare surface functionalization strategies and linkers for aptamer immobilization on nanopipettes to improve sensor performance, reproducibility and yield of functional aptamer-based neurotransmitter biosensors.",
+     "project_types": [
+      "semester_bachelor",
+      "semester_master"
+     ],
+     "domains": [
+      "biosensing",
+      "surface chemistry",
+      "electrochemistry",
+      "nanotechnology"
+     ],
+     "skills": [
+      "wet lab",
+      "surface functionalization",
+      "electrochemical biosensing",
+      "Python"
+     ],
+     "language": "EN",
+     "supervisors": [
+      "Lianxin Xu",
+      "Stella Schuster"
+     ],
+     "status": "available",
+     "academic_period": null
     }
    ]
   },
@@ -8798,25 +8762,55 @@
   },
   "https://www.epfl.ch/labs/create/create-lab/student-projects/": {
    "key": {
-    "content_hash": "a10c99cf72f293b8d19dd23fc5f2b3a315bc50e9759e26dfef8d1d104d663071",
+    "content_hash": "011922c16e7636aec42c75c48ef408c1709e010d3a12c16f496d7089ba303889",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "sti-create-lab"
    ],
-   "extracted_at": "2026-11-24T09:58:05+00:00",
-   "input_tokens": 45406,
-   "output_tokens": 6640,
+   "extracted_at": "2026-11-30T18:04:25+00:00",
+   "input_tokens": 45011,
+   "output_tokens": 5869,
    "truncated": true,
    "error": null,
    "page_kind": "project_list",
    "page_updated_at": null,
    "projects": [
     {
+     "title": "A Dexterous Soft Robotic Hand Powered by Fluidics",
+     "lab_acronym": null,
+     "summary": "Design, cast, and characterise soft pneumatic hinge fingers and drive a multi-degree-of-freedom hand from a single pressure source through fluidic resistance networks. The goal is a demonstrated soft fluidic hand performing gestures and manipulation tasks.",
+     "project_types": [
+      "master_thesis",
+      "semester_bachelor",
+      "semester_master"
+     ],
+     "domains": [
+      "soft robotics",
+      "pneumatic actuation",
+      "robotic hands",
+      "fabrication"
+     ],
+     "skills": [
+      "CAD",
+      "Python",
+      "molding",
+      "laser cutting",
+      "fluidic circuit modelling"
+     ],
+     "language": "EN",
+     "supervisors": [
+      "Sergio Picella",
+      "Mannus Schomaker"
+     ],
+     "status": "available",
+     "academic_period": "Spring 2027"
+    },
+    {
      "title": "Crevasse-Climbing Robot for Alpine Environments",
      "lab_acronym": null,
-     "summary": "Redesign and experimentally validate a robot that climbs inside crevasses, improving mass distribution, adding a stabilisation mechanism against drift, and tolerating non-parallel walls. The final goal is a field-capable prototype demonstrated in a real Alpine crevasse.",
+     "summary": "Redesign and experimentally validate a robot that climbs between opposing surfaces, reducing mass, adding a stabilisation mechanism, and tolerating non-parallel walls. The final goal is a field-capable prototype demonstrated in a real mountain crevasse.",
      "project_types": [
       "master_thesis"
      ],
@@ -8824,15 +8818,13 @@
       "field robotics",
       "mechanical design",
       "climbing robots",
-      "alpine environments"
+      "alpine robotics"
      ],
      "skills": [
       "CAD",
-      "mechanical design",
-      "rapid prototyping",
       "3D printing",
+      "rapid prototyping",
       "actuators",
-      "sensors",
       "embedded systems"
      ],
      "language": "EN",
@@ -8846,13 +8838,13 @@
     {
      "title": "Mechanical Design of an Underactuated Hand with Integrated Variable Stiffness Actuation",
      "lab_acronym": null,
-     "summary": "Design and 3D-print a compact underactuated finger or hand that integrates series and parallel variable stiffness actuator layouts, with springs, tendon routing and motors packaged within hand size limits. The work includes CAD sizing and prototype characterisation.",
+     "summary": "Design and 3D-print a compact underactuated finger and/or hand that packages series and parallel variable stiffness actuator layouts, with springs and tendon routing sized in CAD. The aim is to show that adapting joint stiffness and rest position offloads holding torque from the motor.",
      "project_types": [],
      "domains": [
-      "robotics",
       "robotic hands",
       "variable stiffness actuation",
-      "mechanism design"
+      "mechanism design",
+      "soft robotics"
      ],
      "skills": [
       "CAD",
@@ -8870,11 +8862,11 @@
     {
      "title": "Port-Hamiltonian Virtual Model Control of a Soft Arm with Learned Passive Dynamics",
      "lab_acronym": null,
-     "summary": "Learn the configuration-dependent dynamics of a tendon-driven soft arm with a passivity-preserving port-Hamiltonian neural model, then optimise the virtual model control parameters on the learned model. The approach is validated on reaching and contact tasks against hand-tuned baselines.",
+     "summary": "Learn the configuration-dependent dynamics of a tendon-driven soft arm with a passivity-preserving port-Hamiltonian neural architecture, then optimise virtual model control parameters on the learned model. The controller is to be validated on reaching and contact tasks against hand-tuned baselines.",
      "project_types": [],
      "domains": [
       "soft robotics",
-      "control",
+      "control theory",
       "machine learning",
       "passivity-based control"
      ],
@@ -8895,21 +8887,22 @@
     {
      "title": "Robotic data center maintenance, Imitation learning",
      "lab_acronym": null,
-     "summary": "Train a robotic arm to perform data center maintenance tasks, starting with hard-drive swaps on a mock server rack. Demonstrations are collected by teleoperation and imitation learning policies are trained from visual observations, then validated on a real robot.",
+     "summary": "Train a robotic arm to perform hard-drive swaps on a mock server rack using teleoperated demonstrations and visual imitation learning policies. The project targets robust grasping in cluttered racks and recovery from failures, validated on a real robot.",
      "project_types": [
       "master_thesis",
       "semester_bachelor",
       "semester_master"
      ],
      "domains": [
-      "robotic manipulation",
       "imitation learning",
-      "computer vision"
+      "robotic manipulation",
+      "computer vision",
+      "data center automation"
      ],
      "skills": [
       "robotic control",
       "machine learning",
-      "imitation learning",
+      "diffusion policies",
       "computer vision",
       "teleoperation"
      ],
@@ -8924,7 +8917,7 @@
     {
      "title": "Robotic functional testing of surgical instruments",
      "lab_acronym": null,
-     "summary": "Automate the functional pass/fail testing of surgical instruments with a robotic arm that actuates each tool and uses force, torque and camera data. A machine learning layer will classify healthy versus worn instruments.",
+     "summary": "Automate the functional pass/fail testing of surgical instruments with a robotic arm that actuates each tool and uses force, torque, and camera data. A machine learning layer is to classify healthy versus worn tools, validated on the real robotic platform.",
      "project_types": [
       "master_thesis",
       "semester_bachelor",
@@ -8932,7 +8925,7 @@
      ],
      "domains": [
       "robotic manipulation",
-      "sensing",
+      "sensor integration",
       "machine learning",
       "medical robotics"
      ],
@@ -8954,24 +8947,23 @@
     {
      "title": "Rail switching in a multi-robot system: transfer mechanism design and fleet path allocation",
      "lab_acronym": null,
-     "summary": "Design and prototype a mechanical switch that moves rail carriages between rails at a junction, and develop a planning layer that allocates routes to the fleet without collisions or deadlocks. Validation is done on the lab's rail robot platform.",
+     "summary": "Design and test a mechanical switch that moves rail carriages between tracks at a junction, and develop a planning layer that allocates routes to the fleet without collisions or deadlocks. The work is validated on the real rail robot platform.",
      "project_types": [
       "master_thesis",
       "semester_bachelor",
       "semester_master"
      ],
      "domains": [
-      "robotics",
       "mechatronics",
-      "multi-robot planning",
-      "path planning"
+      "multi-robot coordination",
+      "path planning",
+      "mechanical design"
      ],
      "skills": [
       "CAD",
       "rapid prototyping",
       "motion planning",
-      "multi-robot coordination",
-      "optimization"
+      "multi-robot optimization"
      ],
      "language": "EN",
      "supervisors": [
@@ -8984,19 +8976,20 @@
     {
      "title": "Lati-gami Heart, a Programmable Soft Robotic Heart Simulator for Valve Repair and Pathology Studies",
      "lab_acronym": null,
-     "summary": "Build a soft robotic heart simulator from origami structures and programmable 3D-printed lattices, whose disease state can be programmed to study cardiac pathologies and test heart valve repair strategies in vitro.",
+     "summary": "Design and build a soft robotic heart from origami actuators and programmable 3D-printed lattices whose disease state can be programmed. The heart is to be used to test heart valve repair strategies in a circulation test rig.",
      "project_types": [
       "master_thesis"
      ],
      "domains": [
       "soft robotics",
-      "origami",
+      "origami structures",
       "metamaterials",
-      "medical devices"
+      "biomedical devices"
      ],
      "skills": [
       "CAD",
       "multi-material 3D printing",
+      "lattice design",
       "Python",
       "MATLAB"
      ],
@@ -9010,7 +9003,7 @@
     {
      "title": "Lattice Trunk, an Elephant-Inspired Soft Manipulator that Bends, Twists and Feels",
      "lab_acronym": null,
-     "summary": "Develop an elephant-trunk-inspired soft manipulator printed as one piece of programmable lattice, with embedded sensing for contact, pressure and shear. The trunk will be mounted on a tendon-driven base and used for wrapping, pinching and picking tasks.",
+     "summary": "Design a soft robotic trunk printed as one piece of programmable lattice, with embedded sensing in the body and tip, so it can feel contact and grasp objects. The trunk is to be mounted on a tendon-driven base and head and characterised with demonstrations of wrapping, pinching, and picking.",
      "project_types": [
       "master_thesis",
       "semester_bachelor",
@@ -9019,15 +9012,17 @@
      "domains": [
       "soft robotics",
       "lattice structures",
-      "tactile sensing",
-      "bio-inspired manipulation"
+      "bio-inspired manipulation",
+      "tactile sensing"
      ],
      "skills": [
       "CAD",
       "3D printing",
       "MATLAB",
       "Python",
-      "motors and sensors (Dynamixel, ESP32/Arduino) a plus"
+      "Dynamixel",
+      "ESP32",
+      "Arduino"
      ],
      "language": "EN",
      "supervisors": [
@@ -9039,23 +9034,23 @@
     {
      "title": "Programmable thermochromic skin with sensorimotor control",
      "lab_acronym": null,
-     "summary": "Develop a multi-modal artificial skin with integrated sensing (color, temperature, proprioception) and programmable thermochromic heating, for robot-environment interaction and wearable gloves. The project covers electronics, sensor interfacing and data acquisition.",
+     "summary": "Develop a multi-modal artificial skin with color, temperature, and proprioceptive sensing, using programmable thermochromic elements driven by resistive heaters. The skin is intended to enhance robot sensing and be integrated into wearable gloves for humans and robots.",
      "project_types": [],
      "domains": [
       "artificial skin",
-      "soft robotics",
       "flexible electronics",
+      "soft robotics",
       "human-robot interaction"
      ],
      "skills": [
       "PCB design",
-      "microcontroller programming (Arduino, ESP32, STM32)",
+      "MOSFET/PWM control",
+      "Arduino",
+      "ESP32",
       "C/C++",
       "Python",
-      "MATLAB",
       "CAD",
-      "silicone casting",
-      "machine learning"
+      "silicone casting"
      ],
      "language": "EN",
      "supervisors": [
@@ -9067,7 +9062,7 @@
     {
      "title": "Chewing Robot with Sensorimotor, CPG and EMG Control",
      "lab_acronym": null,
-     "summary": "Control a 6-DOF chewing robot (mouth, jaw and teeth) to reproduce human chewing movements, monitored with force sensors and cameras. The project includes CPG and PID control and EMG signal processing, with possible integration of artificial saliva and a soft tongue.",
+     "summary": "Control a 6-DOF chewing robot (mouth, jaw, teeth) to simulate human chewing movements, monitored by force sensors and cameras. The project may also add artificial saliva and a soft robotic tongue to the system.",
      "project_types": [],
      "domains": [
       "bio-inspired robotics",
@@ -9092,15 +9087,17 @@
     {
      "title": "Robotic Tongue and Lip-Dependent Speech Expression",
      "lab_acronym": null,
-     "summary": "Design a soft robotic oral cavity with a tongue that can replicate human tongue motions to produce articulate speech sounds, coordinated with lip expression. The work includes robot design, actuator and sensor integration, and sound data analysis.",
+     "summary": "Design a soft robotic oral cavity with a flexible tongue and lips that reproduces articulate speech sounds. The project covers robot design and fabrication, motor and pump actuation with sensors, and sound data analysis.",
      "project_types": [],
      "domains": [
       "soft robotics",
       "speech production",
-      "bio-inspired robotics"
+      "bio-inspired robotics",
+      "acoustics"
      ],
      "skills": [
-      "Fusion 360 or SolidWorks",
+      "Fusion 360",
+      "SolidWorks",
       "soft robotics fabrication",
       "motor and pump control",
       "Python",
@@ -9116,7 +9113,7 @@
     {
      "title": "Tendon-driven Soft Robotic Stomach",
      "lab_acronym": null,
-     "summary": "Design and prototype a minimalistic tendon-driven soft robotic stomach that reproduces the mechanical motions of human digestion, based on a review of existing artificial stomach designs.",
+     "summary": "Design and prototype a minimalistic tendon-driven robotic stomach that reproduces the mechanical motions of human digestion, based on a review of existing artificial stomach designs. The prototype is to be controlled with motors and pumps.",
      "project_types": [],
      "domains": [
       "soft robotics",
@@ -9124,7 +9121,8 @@
       "bio-inspired robotics"
      ],
      "skills": [
-      "Fusion 360 or SolidWorks",
+      "Fusion 360",
+      "SolidWorks",
       "soft robotics fabrication",
       "motor and pump control",
       "Python",
@@ -13402,16 +13400,16 @@
   },
   "https://www.epfl.ch/labs/disal/teaching/student_projects/": {
    "key": {
-    "content_hash": "0858d6bfa7070e06d471779b206088440c9b280f5e712702f3f3764a81973383",
+    "content_hash": "6ae749327f28667eb24d15d87dbc7d42e210e940f9b9d5c8234d77cdda9f8def",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "enac-disal"
    ],
-   "extracted_at": "2026-11-24T11:03:53+00:00",
-   "input_tokens": 36446,
-   "output_tokens": 4287,
+   "extracted_at": "2026-11-30T18:04:46+00:00",
+   "input_tokens": 35995,
+   "output_tokens": 4943,
    "truncated": false,
    "error": null,
    "page_kind": "project_list",
@@ -13420,25 +13418,24 @@
     {
      "title": "Three-Dimensional UWB Localization for Heterogeneous Ground–Aerial Robot Teams",
      "lab_acronym": null,
-     "summary": "Extend a Webots UWB localization simulation framework so that aerial robots can be localized with ground-based anchors, including 3D estimation and LOS/NLOS measurement models. The work is evaluated across environments, anchor configurations and aerial trajectories, with optional hardware-in-the-loop and motion-capture experiments for a master project.",
+     "summary": "Extend an existing Webots UWB localization simulation framework, with ground-based anchors and mobile tags, to aerial robots. The work covers 3D estimation, LOS/NLOS measurement models, and evaluation across environments and trajectories.",
      "project_types": [
       "semester_bachelor",
       "semester_master",
       "master_thesis"
      ],
      "domains": [
-      "robotics",
       "localization",
-      "multi-robot systems",
-      "simulation"
+      "robotics",
+      "multi-robot systems"
      ],
      "skills": [
       "Python",
       "C++",
       "probability",
       "linear algebra",
-      "Webots",
-      "ROS 2"
+      "ROS 2",
+      "Webots"
      ],
      "language": "EN",
      "supervisors": [
@@ -13450,24 +13447,24 @@
     {
      "title": "Cooperative Gas Source Localization with Infrastructure-Free UWB Positioning",
      "lab_acronym": null,
-     "summary": "Investigate cooperative gas source localization with heterogeneous robot teams whose positions come from infrastructure-free UWB relative localization. The student builds a simplified 2D gas-source environment, implements a cooperative estimation algorithm, and evaluates it with ground-truth, noisy and UWB-estimated robot positions.",
+     "summary": "Investigate cooperative gas source localization with heterogeneous robot teams whose positions come from infrastructure-free UWB relative localization. The project develops a 2D gas-source simulation and a cooperative estimation algorithm, evaluated under ground-truth, noisy and UWB-estimated positions.",
      "project_types": [
       "semester_bachelor",
       "semester_master",
       "master_thesis"
      ],
      "domains": [
-      "robotics",
+      "gas source localization",
       "multi-robot systems",
-      "localization",
-      "machine learning"
+      "probabilistic estimation"
      ],
      "skills": [
       "Python",
-      "PyTorch",
-      "reinforcement learning",
       "probability",
-      "Webots"
+      "statistics",
+      "ROS 2",
+      "Webots",
+      "numerical simulation"
      ],
      "language": "EN",
      "supervisors": [
@@ -13479,7 +13476,7 @@
     {
      "title": "Robotic Gas Sensor Calibration",
      "lab_acronym": null,
-     "summary": "Design an efficient calibration set-up, run before take-off, to estimate absolute gas concentration with low-cost MOX and PID gas sensors mounted on a quadcopter. The set-up integrates temperature, humidity, flow, gas sensors and actuators (pump, valve, quadcopter), building on prior deconvolution work to compensate slow sensor dynamics.",
+     "summary": "Design an efficient pre-flight calibration set-up for low-cost MOX and PID gas sensors on a quadcopter, to estimate absolute gas concentration and compensate slow sensor dynamics. The set-up integrates temperature, humidity, flow, gas sensors, a pump, a valve and the quadcopter.",
      "project_types": [
       "semester_bachelor",
       "semester_master",
@@ -13504,7 +13501,7 @@
     {
      "title": "Multi-Agent Reinforcement Learning for Gas Source Localization",
      "lab_acronym": null,
-     "summary": "Extend the reinforcement learning approach for gas source localization (DDPG, SAC on a Gas Distribution Mapping basis) to a multi-robot system using multi-agent RL. The work studies what information agents should exchange, robustness to communication limits such as packet drops, and efficient message compression.",
+     "summary": "Extend reinforcement learning based gas source localization to a multi-robot system using multi-agent RL. The project studies which information agents should exchange, robustness to communication losses, and efficient message compression.",
      "project_types": [
       "semester_bachelor",
       "semester_master",
@@ -13512,14 +13509,12 @@
      ],
      "domains": [
       "reinforcement learning",
-      "multi-robot systems",
-      "gas sensing",
-      "robotics"
+      "multi-agent systems",
+      "gas source localization"
      ],
      "skills": [
       "Python",
-      "PyTorch",
-      "reinforcement learning"
+      "PyTorch"
      ],
      "language": "EN",
      "supervisors": [
@@ -13531,7 +13526,7 @@
     {
      "title": "Asymmetric Multi-modal Deep Vision Model Compression",
      "lab_acronym": null,
-     "summary": "Compress neural networks that fuse RGB and thermal images so they can run in real time on small robots with limited compute. The project applies pruning and quantization to reduce memory, inference time and energy, and studies how robust each visual modality is to compression.",
+     "summary": "Compress RGB-thermal deep vision networks by pruning and quantization to reduce memory, inference time and energy for deployment on small robots. The project also studies how robust the different visual modalities are to compression.",
      "project_types": [
       "semester_bachelor",
       "semester_master",
@@ -13540,13 +13535,12 @@
      "domains": [
       "computer vision",
       "model compression",
-      "robotics",
-      "neural networks"
+      "multi-modal perception"
      ],
      "skills": [
-      "Python",
+      "neural networks",
       "Linux",
-      "neural networks"
+      "programming"
      ],
      "language": "EN",
      "supervisors": [
@@ -13558,7 +13552,7 @@
     {
      "title": "Thermal Burst Imaging for Optical Gas Imaging",
      "lab_acronym": null,
-     "summary": "Increase the signal of thermal frames for detecting weak signals such as gas by burst imaging with motion-compensated dense image matching. The method must be robust to a dynamic scene and can use classic variational methods, learned methods, or a combination.",
+     "summary": "Increase the signal of thermal frames through burst imaging, using dense image matching robust to motion and dynamic scenes, to detect weak signals such as gas leaks. The project can use classic variational methods, learned methods, or a combination.",
      "project_types": [
       "semester_bachelor",
       "semester_master",
@@ -13567,13 +13561,9 @@
      "domains": [
       "computer vision",
       "thermal imaging",
-      "signal processing",
-      "deep learning"
+      "burst imaging"
      ],
-     "skills": [
-      "deep learning",
-      "signal processing"
-     ],
+     "skills": [],
      "language": "EN",
      "supervisors": [
       "Alexander Wallén Kiessling"
@@ -13584,7 +13574,7 @@
     {
      "title": "Robust indoor–outdoor state estimation for a compact multirotor",
      "lab_acronym": null,
-     "summary": "Design and test a sensor fusion strategy that keeps the position estimate of a micro aerial vehicle continuous and accurate when flying between outdoor (GNSS) and indoor (visual-inertial odometry) spaces. The work measures sensor behaviour across transitions in real flights and reproduces the degradations in Webots simulation.",
+     "summary": "Measure and reproduce how visual-inertial odometry and GNSS degrade during outdoor-to-indoor transitions of a compact MAV, then design and test a fusion strategy that keeps position estimates continuous through the doorway. A master project may also study AprilTag absolute position anchors.",
      "project_types": [
       "semester_bachelor",
       "semester_master",
@@ -13593,7 +13583,6 @@
      "domains": [
       "state estimation",
       "sensor fusion",
-      "robotics",
       "aerial robotics"
      ],
      "skills": [
@@ -13615,22 +13604,20 @@
     {
      "title": "Comparing PSO and Reinforcement Learning for Training Robot Controllers",
      "lab_acronym": null,
-     "summary": "Perform a fair comparison of Particle Swarm Optimization and reinforcement learning when both train the same feedforward neural network controller on a multi-robot benchmark. The project includes a literature review, implementation of both algorithms in a high-fidelity simulator, and analysis of the solutions found under comparable evaluation budgets.",
+     "summary": "Perform a fair comparison of Particle Swarm Optimization and reinforcement learning when both train the same feedforward neural network controller on a multi-robot benchmark. The project includes a literature review, implementation in a high-fidelity simulator, and analysis of the solutions found.",
      "project_types": [
       "semester_bachelor",
       "semester_master",
       "master_thesis"
      ],
      "domains": [
-      "machine learning",
       "reinforcement learning",
-      "evolutionary optimization",
-      "robotics"
+      "particle swarm optimization",
+      "robot control"
      ],
      "skills": [
       "TensorFlow",
-      "PyTorch",
-      "neural networks"
+      "PyTorch"
      ],
      "language": "EN",
      "supervisors": [
@@ -13642,7 +13629,7 @@
     {
      "title": "Active Sound Source Localization and Ego-Noise Mitigation for Mobile Robots",
      "lab_acronym": null,
-     "summary": "Develop an onboard acoustic localization framework in which a mobile robot with a microphone array localizes sound sources despite its own motor and wheel noise. The work characterizes and suppresses ego-noise, then implements multi-channel localization (GCC-PHAT, SRP-PHAT or trilateration) and evaluates it on real hardware.",
+     "summary": "Develop an onboard acoustic localization framework in which a mobile robot uses a microphone array to localize sound sources despite its own motor and wheel noise. The project covers ego-noise suppression and multi-channel localization such as GCC-PHAT, SRP-PHAT or trilateration, tested on real hardware.",
      "project_types": [
       "semester_bachelor",
       "semester_master",
@@ -13650,8 +13637,8 @@
      ],
      "domains": [
       "sound source localization",
-      "mobile robotics",
-      "signal processing"
+      "acoustics",
+      "mobile robotics"
      ],
      "skills": [
       "signal processing"
@@ -13666,7 +13653,7 @@
     {
      "title": "Vision-Language Uncertainty Maps for Drone Search",
      "lab_acronym": null,
-     "summary": "Build a per-cell probability and uncertainty map of target location for drone search, combining a satellite-image prior scored with a vision-language model, a fine-tuned compact VLM detector on drone images, and in-flight observations. The method is benchmarked in simulation on satellite images with known target locations.",
+     "summary": "Build a per-cell probability and uncertainty map of target location from a satellite image, an operator's text description and drone images, using vision-language models. The method is to be benchmarked in simulation on satellite images with known target locations.",
      "project_types": [
       "semester_bachelor",
       "semester_master",
@@ -13675,8 +13662,7 @@
      "domains": [
       "vision-language models",
       "uncertainty estimation",
-      "aerial robotics",
-      "computer vision"
+      "aerial robotics"
      ],
      "skills": [
       "Python",
@@ -13694,17 +13680,16 @@
     {
      "title": "Multi-Robot Inspection with ToF-Based Replanning",
      "lab_acronym": null,
-     "summary": "Detect, cell by cell, where an observed asset differs from its prior voxel map using onboard Time-of-Flight depth frames, and replan viewpoints and task assignments accordingly in a multi-MAV inspection system. The approach is evaluated in Webots on deliberately modified assets and, if time allows, with real MAVs.",
+     "summary": "Detect, cell by cell, where an observed asset differs from its prior voxel map using onboard Time-of-Flight depth frames, and replan viewpoints and task assignments accordingly. The approach is to be evaluated in Webots on modified assets and, if time allows, with real MAVs.",
      "project_types": [
       "semester_bachelor",
       "semester_master",
       "master_thesis"
      ],
      "domains": [
-      "multi-robot systems",
+      "multi-robot inspection",
       "viewpoint planning",
-      "change detection",
-      "robotics"
+      "change detection"
      ],
      "skills": [
       "C++",
@@ -14563,16 +14548,16 @@
   },
   "https://www.epfl.ch/labs/eerl/eerl-home-page/https-infoscience-epfl-ch-searchlnenpeerlfcinfoscience-articlecinfoscience-reviewcinfoscience-thesiscinfoscience-workingpaperscinfoscience-proceedingscinfoscience-presentationcin/": {
    "key": {
-    "content_hash": "265008e58ea749a25a3c19f4e51ace68ecc78463d194bba26538697402bc7910",
+    "content_hash": "5fca2c68dd63bc3ec85158fdb0e2e6d41da75fbf72a33962bc847d3126cad216",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "enac-eerl"
    ],
-   "extracted_at": "2026-11-24T11:24:54+00:00",
-   "input_tokens": 29761,
-   "output_tokens": 159,
+   "extracted_at": "2026-11-30T18:05:03+00:00",
+   "input_tokens": 29286,
+   "output_tokens": 106,
    "truncated": false,
    "error": null,
    "page_kind": "no_projects",
@@ -14581,16 +14566,16 @@
   },
   "https://www.epfl.ch/labs/eerl/eerl-home-page/master-and-sie-projects/": {
    "key": {
-    "content_hash": "90657b9669df77240782429da8aa3156df6a83225368e8e14bc2b22d2649ab1a",
+    "content_hash": "74c9f224a7dbc81c5bc63ecc4f4ce06433bf03678147adecb0e1b259ad744a12",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "enac-eerl"
    ],
-   "extracted_at": "2026-11-24T11:25:00+00:00",
-   "input_tokens": 4388,
-   "output_tokens": 718,
+   "extracted_at": "2026-11-30T18:05:05+00:00",
+   "input_tokens": 3834,
+   "output_tokens": 644,
    "truncated": false,
    "error": null,
    "page_kind": "project_list",
@@ -14599,17 +14584,16 @@
     {
      "title": "Analysis of Bioaerosol Measurements from the West Coast of Greenland",
      "lab_acronym": null,
-     "summary": "Study biological aerosol particles along the south-west coast of Greenland using bioaerosol measurement data.",
+     "summary": "Study biological aerosol particles along the south-west coast of Greenland, using bioaerosol measurements from that region.",
      "project_types": [
       "semester_bachelor",
       "semester_master",
-      "master_thesis",
-      "other"
+      "master_thesis"
      ],
      "domains": [
-      "aerosol science",
       "atmospheric science",
-      "environmental science"
+      "bioaerosols",
+      "polar science"
      ],
      "skills": [],
      "language": "EN",
@@ -14620,44 +14604,12 @@
     {
      "title": "Processing aerosol particles concentration data from airborne measurements in coastal Antarctica",
      "lab_acronym": null,
-     "summary": "Analyze and interpret aerosol particle concentration data from a flight campaign in coastal Antarctica.",
+     "summary": "Analyse and interpret aerosol particle concentration data collected during a flight campaign in coastal Antarctica.",
      "project_types": [],
      "domains": [
-      "aerosol science",
       "atmospheric science",
-      "polar research"
-     ],
-     "skills": [],
-     "language": "EN",
-     "supervisors": [],
-     "status": "available",
-     "academic_period": null
-    },
-    {
-     "title": "Aerosol background concentrations at Neumayer Station III",
-     "lab_acronym": null,
-     "summary": "Analyze long-term observational aerosol data from the Neumayer Station III in coastal Antarctica.",
-     "project_types": [],
-     "domains": [
-      "aerosol science",
-      "atmospheric science",
-      "polar research"
-     ],
-     "skills": [],
-     "language": "EN",
-     "supervisors": [],
-     "status": "available",
-     "academic_period": null
-    },
-    {
-     "title": "Improvement of a tethered balloon payload",
-     "lab_acronym": null,
-     "summary": "Perform laboratory experiments and code data processing routines to improve a tethered balloon payload.",
-     "project_types": [],
-     "domains": [
-      "instrumentation",
-      "atmospheric science",
-      "embedded systems"
+      "aerosols",
+      "polar science"
      ],
      "skills": [],
      "language": "EN",
@@ -14712,44 +14664,6 @@
     }
    ]
   },
-  "https://www.epfl.ch/labs/eerl/eerl-home-page/master-and-sie-projects/improving-the-payload-of-a-tethered-balloon/": {
-   "key": {
-    "content_hash": "2c26e62b2fefe57b02eef676f0b4267f57f0ebf88ab13cffa85ab173ed5b0b1a",
-    "prompt": "extract_v3:51fd7149",
-    "engine": "claude-code:haiku"
-   },
-   "lab_ids": [
-    "enac-eerl"
-   ],
-   "extracted_at": "2026-11-24T11:25:15+00:00",
-   "input_tokens": 4576,
-   "output_tokens": 314,
-   "truncated": false,
-   "error": null,
-   "page_kind": "single_project",
-   "page_updated_at": null,
-   "projects": [
-    {
-     "title": "Improving the payload of a tethered balloon",
-     "lab_acronym": null,
-     "summary": "Compare old and new instruments of a tethered balloon payload (wind sensors and cloud droplet spectrometers) to ensure consistent observations, including processing of new sonic anemometer data and building a cloud generation setup in a climate chamber at ALPOLE.",
-     "project_types": [],
-     "domains": [
-      "atmospheric science",
-      "instrumentation",
-      "meteorology",
-      "cloud physics"
-     ],
-     "skills": [],
-     "language": "EN",
-     "supervisors": [
-      "Lionel Favre"
-     ],
-     "status": "unknown",
-     "academic_period": null
-    }
-   ]
-  },
   "https://www.epfl.ch/labs/eerl/eerl-home-page/master-and-sie-projects/master-thesis-quantifying-aerosol-particles-concentration-variability-in-coastal-antarctica/": {
    "key": {
     "content_hash": "b0fe3a453ea1aabbc33d7b259450056b6cd7f9b4c53a128bdc4893d4b82b59be",
@@ -14789,51 +14703,6 @@
      "language": "EN",
      "supervisors": [],
      "status": "available",
-     "academic_period": null
-    }
-   ]
-  },
-  "https://www.epfl.ch/labs/eerl/eerl-home-page/master-and-sie-projects/warm-air-mass-intrusions-in-the-arctic/": {
-   "key": {
-    "content_hash": "4ab46c5096bf3a715d99cb900a9e206f232984d0df27d14b4720783550c8d195",
-    "prompt": "extract_v3:51fd7149",
-    "engine": "claude-code:haiku"
-   },
-   "lab_ids": [
-    "enac-eerl"
-   ],
-   "extracted_at": "2026-11-24T11:25:32+00:00",
-   "input_tokens": 4908,
-   "output_tokens": 362,
-   "truncated": false,
-   "error": null,
-   "page_kind": "single_project",
-   "page_updated_at": null,
-   "projects": [
-    {
-     "title": "Warm air mass intrusions in the Arctic",
-     "lab_acronym": null,
-     "summary": "Evaluate the Weather Research and Forecasting (WRF) model's representation of meteorology and cloud properties during a MOSAiC warm air intrusion event, and test how microphysics schemes and secondary ice production affect simulated cloud phase and precipitation.",
-     "project_types": [
-      "master_thesis"
-     ],
-     "domains": [
-      "atmospheric science",
-      "arctic climate",
-      "cloud microphysics",
-      "numerical weather prediction"
-     ],
-     "skills": [
-      "WRF",
-      "ERA5",
-      "MOSAiC observations"
-     ],
-     "language": "EN",
-     "supervisors": [
-      "Berkay Dönmez",
-      "Julia Schmale"
-     ],
-     "status": "unknown",
      "academic_period": null
     }
    ]
@@ -19853,6 +19722,202 @@
     }
    ]
   },
+  "https://www.epfl.ch/labs/gr-pu/student-projects/": {
+   "key": {
+    "content_hash": "43cf0d329146b16cd23b43701b5e040bfc2c7a398395bf8c80d8323a18ad9309",
+    "prompt": "extract_v3:51fd7149",
+    "engine": "claude-code:haiku"
+   },
+   "lab_ids": [
+    "ic-hci"
+   ],
+   "extracted_at": "2026-11-30T18:05:09+00:00",
+   "input_tokens": 3655,
+   "output_tokens": 195,
+   "truncated": false,
+   "error": null,
+   "page_kind": "no_projects",
+   "page_updated_at": null,
+   "projects": []
+  },
+  "https://www.epfl.ch/labs/gr-pu/student-projects/master-and-bachelor-theses/": {
+   "key": {
+    "content_hash": "caa4bdcea13eeaf99ccfaf132344a5b44172ae8b09d14ac618fb9dce38cb47db",
+    "prompt": "extract_v3:51fd7149",
+    "engine": "claude-code:haiku"
+   },
+   "lab_ids": [
+    "ic-hci"
+   ],
+   "extracted_at": "2026-11-30T18:05:11+00:00",
+   "input_tokens": 10347,
+   "output_tokens": 1563,
+   "truncated": false,
+   "error": null,
+   "page_kind": "project_list",
+   "page_updated_at": null,
+   "projects": [
+    {
+     "title": "Three People Talk: An AI Travel Agent for Collaborative Itinerary Planning",
+     "lab_acronym": null,
+     "summary": "Design an AI-powered travel agent within Microsoft Copilot that holds a three-way conversation between the user, the AI, and online travel data sources. The agent retrieves and adjusts travel options (flights, hotels) from real-time data and refines the itinerary collaboratively with the user.",
+     "project_types": [
+      "semester_bachelor",
+      "semester_master",
+      "master_thesis"
+     ],
+     "domains": [
+      "conversational ai",
+      "human-computer interaction",
+      "travel planning",
+      "llm agents"
+     ],
+     "skills": [],
+     "language": "EN",
+     "supervisors": [
+      "Dr. Pearl Pu"
+     ],
+     "status": "available",
+     "academic_period": "Spring 2026"
+    },
+    {
+     "title": "Autonomous AI Customer Service Agent for Efficient Issue Resolution",
+     "lab_acronym": null,
+     "summary": "Design an AI-driven email agent that autonomously manages multi-step customer service interactions, tracking case history and following up on queries across multiple exchanges. The project includes researching existing AI customer service solutions and proposing innovative features, with a video prototype within Microsoft Copilot.",
+     "project_types": [
+      "semester_bachelor",
+      "semester_master",
+      "master_thesis"
+     ],
+     "domains": [
+      "customer service automation",
+      "conversational ai",
+      "human-computer interaction",
+      "llm agents"
+     ],
+     "skills": [],
+     "language": "EN",
+     "supervisors": [
+      "Dr. Pearl Pu"
+     ],
+     "status": "available",
+     "academic_period": "Spring 2026"
+    },
+    {
+     "title": "Three People Talk: An AI Travel Agent for Collaborative Itinerary Planning",
+     "lab_acronym": null,
+     "summary": "Design an AI-powered travel agent within Microsoft Copilot that holds a three-way conversation between the user, the AI, and online travel data sources. The agent retrieves and adjusts travel options from real-time data and refines the itinerary collaboratively with the user.",
+     "project_types": [
+      "semester_bachelor",
+      "semester_master",
+      "master_thesis"
+     ],
+     "domains": [
+      "conversational ai",
+      "human-computer interaction",
+      "travel planning",
+      "llm agents"
+     ],
+     "skills": [],
+     "language": "EN",
+     "supervisors": [
+      "Dr. Pearl Pu"
+     ],
+     "status": "available",
+     "academic_period": "Spring 2025"
+    },
+    {
+     "title": "Autonomous AI Customer Service Agent for Efficient Issue Resolution",
+     "lab_acronym": null,
+     "summary": "Design an AI-driven email agent that autonomously manages multi-step customer service interactions, tracking case history and following up on queries across multiple exchanges. The project includes researching existing AI customer service solutions and proposing innovative features, with a video prototype within Microsoft Copilot.",
+     "project_types": [
+      "semester_bachelor",
+      "semester_master",
+      "master_thesis"
+     ],
+     "domains": [
+      "customer service automation",
+      "conversational ai",
+      "human-computer interaction",
+      "llm agents"
+     ],
+     "skills": [],
+     "language": "EN",
+     "supervisors": [
+      "Dr. Pearl Pu"
+     ],
+     "status": "available",
+     "academic_period": "Spring 2025"
+    }
+   ]
+  },
+  "https://www.epfl.ch/labs/gr-pu/student-projects/semester-projects/": {
+   "key": {
+    "content_hash": "c89603852b451ab163d942bc85ab3900dc6b2ecd67706195b9ce5b20fcdb2dad",
+    "prompt": "extract_v3:51fd7149",
+    "engine": "claude-code:haiku"
+   },
+   "lab_ids": [
+    "ic-hci"
+   ],
+   "extracted_at": "2026-11-30T18:05:18+00:00",
+   "input_tokens": 24254,
+   "output_tokens": 1257,
+   "truncated": false,
+   "error": null,
+   "page_kind": "project_list",
+   "page_updated_at": null,
+   "projects": [
+    {
+     "title": "Three People Talk: An AI Travel Agent for Collaborative Itinerary Planning",
+     "lab_acronym": null,
+     "summary": "Design an AI-powered travel agent within Microsoft Copilot that holds a three-way conversation between the user, the AI, and online travel data sources. The agent retrieves and adjusts travel options from real-time data and refines the itinerary collaboratively with the user.",
+     "project_types": [
+      "semester_bachelor",
+      "semester_master",
+      "master_thesis"
+     ],
+     "domains": [
+      "conversational ai",
+      "human-computer interaction",
+      "recommender systems"
+     ],
+     "skills": [
+      "Microsoft Copilot"
+     ],
+     "language": "EN",
+     "supervisors": [
+      "Dr. Pearl Pu"
+     ],
+     "status": "available",
+     "academic_period": "Spring 2025"
+    },
+    {
+     "title": "Autonomous AI Customer Service Agent for Efficient Issue Resolution",
+     "lab_acronym": null,
+     "summary": "Design an AI-driven email agent that autonomously manages multi-step customer service interactions, tracks case history across exchanges, follows up on queries, and notifies users only when input or approval is needed. The project includes a review of existing AI customer service solutions.",
+     "project_types": [
+      "semester_bachelor",
+      "semester_master",
+      "master_thesis"
+     ],
+     "domains": [
+      "conversational ai",
+      "customer service automation",
+      "human-computer interaction"
+     ],
+     "skills": [
+      "Microsoft Copilot"
+     ],
+     "language": "EN",
+     "supervisors": [
+      "Dr. Pearl Pu"
+     ],
+     "status": "available",
+     "academic_period": "Spring 2026"
+    }
+   ]
+  },
   "https://www.epfl.ch/labs/gr-schuhmacher/open-positions/": {
    "key": {
     "content_hash": "04987b2aad88aa6a4da9954be46c9c2cee15112fbc4ce1fd15164c9b7bfc8ad5",
@@ -19891,25 +19956,63 @@
   },
   "https://www.epfl.ch/labs/grid-ess/grid-integrated-energy-storage-systems-lab/student-projects/": {
    "key": {
-    "content_hash": "78b9b0e3e21cca326248fe55c4f2c009ff32f5b01e152a9f5ec97a4a16aea0c7",
+    "content_hash": "e6b9c8b36893c0ea3475cc676d0ef40fe528d879e9e5be67ec5928c27dab29f4",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "sti-grid-ess"
    ],
-   "extracted_at": "2026-11-24T10:05:52+00:00",
-   "input_tokens": 5243,
-   "output_tokens": 1782,
+   "extracted_at": "2026-11-30T18:05:23+00:00",
+   "input_tokens": 4889,
+   "output_tokens": 2353,
    "truncated": false,
    "error": null,
    "page_kind": "project_list",
    "page_updated_at": null,
    "projects": [
     {
+     "title": "Distribution Network Model Correction Using Local Measurements: Detecting and Correcting Record Errors",
+     "lab_acronym": null,
+     "summary": "Correct errors in distribution network model records by detecting inconsistencies using local measurements. The topic concerns the accuracy of power distribution grid data.",
+     "project_types": [
+      "master_thesis",
+      "semester_master"
+     ],
+     "domains": [
+      "power distribution grids",
+      "data quality",
+      "energy systems"
+     ],
+     "skills": [],
+     "language": "EN",
+     "supervisors": [],
+     "status": "available",
+     "academic_period": null
+    },
+    {
+     "title": "Physics-informed Counterfactual Baselines for Remunerating Residential Flexibility in Distribution Grids",
+     "lab_acronym": null,
+     "summary": "Develop physics-informed counterfactual baselines to remunerate residential flexibility provided in distribution grids. The topic relates to fair compensation of demand-side flexibility.",
+     "project_types": [
+      "master_thesis",
+      "semester_master"
+     ],
+     "domains": [
+      "energy systems",
+      "distribution grids",
+      "flexibility markets"
+     ],
+     "skills": [],
+     "language": "EN",
+     "supervisors": [],
+     "status": "available",
+     "academic_period": null
+    },
+    {
      "title": "LLM-Evolved Repair Layers for Neural Optimal Power Flow Proxies",
      "lab_acronym": null,
-     "summary": "Develops repair layers, evolved with large language models, to improve neural network proxies for optimal power flow in power systems.",
+     "summary": "Use LLM-driven evolution to design repair layers that improve neural network proxies for optimal power flow. The topic combines power system optimization with machine learning.",
      "project_types": [
       "semester_master"
      ],
@@ -19927,7 +20030,7 @@
     {
      "title": "Grid-Aware, Fair and Adaptive Formation of Local Energy Communities",
      "lab_acronym": null,
-     "summary": "Studies how local energy communities can be formed in a grid-aware, fair and adaptive way.",
+     "summary": "Study how local energy communities can be formed in a grid-aware, fair and adaptive way. The topic addresses community design within distribution grid constraints.",
      "project_types": [
       "master_thesis",
       "semester_master"
@@ -19935,7 +20038,7 @@
      "domains": [
       "energy communities",
       "power distribution grids",
-      "optimization"
+      "energy systems"
      ],
      "skills": [],
      "language": "EN",
@@ -19946,14 +20049,14 @@
     {
      "title": "Optimal PV Feed-in Limits in Swiss Distribution Grids: Trading off Curtailment Remuneration against Grid Reinforcement",
      "lab_acronym": null,
-     "summary": "Investigates optimal photovoltaic feed-in limits in Swiss distribution grids, weighing curtailment remuneration against grid reinforcement costs.",
+     "summary": "Determine optimal photovoltaic feed-in limits in Swiss distribution grids, balancing curtailment remuneration against the cost of grid reinforcement. The topic concerns solar integration in distribution networks.",
      "project_types": [
       "master_thesis",
       "semester_master"
      ],
      "domains": [
-      "distribution grids",
       "photovoltaics",
+      "distribution grids",
       "energy systems"
      ],
      "skills": [],
@@ -19965,7 +20068,7 @@
     {
      "title": "Dynamic Operating Envelopes Using Voltage Sensitivity for Distribution Networks",
      "lab_acronym": null,
-     "summary": "Explores dynamic operating envelopes for distribution networks based on voltage sensitivity analysis.",
+     "summary": "Compute dynamic operating envelopes for distribution networks based on voltage sensitivity. The topic concerns how much distributed resources can inject or consume without violating grid limits.",
      "project_types": [
       "master_thesis",
       "semester_master"
@@ -19973,7 +20076,7 @@
      "domains": [
       "distribution networks",
       "voltage control",
-      "power systems"
+      "energy systems"
      ],
      "skills": [],
      "language": "EN",
@@ -19984,7 +20087,7 @@
     {
      "title": "Fair and Efficient Optimization of Distribution Grid Interconnection Queues Using Flexible Connection Agreements",
      "lab_acronym": null,
-     "summary": "Aims to optimize distribution grid interconnection queues fairly and efficiently using flexible connection agreements.",
+     "summary": "Optimize the handling of distribution grid interconnection queues using flexible connection agreements, with an emphasis on fairness and efficiency. The topic concerns how new grid connections are granted.",
      "project_types": [
       "master_thesis",
       "semester_master"
@@ -19992,7 +20095,7 @@
      "domains": [
       "distribution grids",
       "optimization",
-      "power systems"
+      "energy policy"
      ],
      "skills": [],
      "language": "EN",
@@ -20003,7 +20106,7 @@
     {
      "title": "Physics-Grounded RAG-Enhanced LLM Agents for Reliable Power-System Simulation, Optimization, and Security Assessment",
      "lab_acronym": null,
-     "summary": "Develops LLM agents grounded in physics and augmented with retrieval for power-system simulation, optimization and security assessment.",
+     "summary": "Build LLM agents grounded in physics and augmented with retrieval for power-system simulation, optimization and security assessment. The topic combines large language models with power system analysis.",
      "project_types": [
       "semester_bachelor",
       "semester_master"
@@ -20011,7 +20114,7 @@
      "domains": [
       "power systems",
       "large language models",
-      "retrieval-augmented generation"
+      "security assessment"
      ],
      "skills": [],
      "language": "EN",
@@ -20022,15 +20125,15 @@
     {
      "title": "Data-driven Network Reduction for Electrical Distribution Networks for TSO-DSO Coordination",
      "lab_acronym": null,
-     "summary": "Studies data-driven network reduction of electrical distribution networks to support coordination between transmission and distribution system operators.",
+     "summary": "Develop data-driven methods to reduce electrical distribution networks for transmission and distribution system operator coordination. The topic concerns simplified network representations for TSO-DSO coordination.",
      "project_types": [
       "master_thesis",
       "semester_master"
      ],
      "domains": [
-      "distribution networks",
-      "data-driven methods",
-      "power systems"
+      "power distribution grids",
+      "network reduction",
+      "data-driven methods"
      ],
      "skills": [],
      "language": "EN",
@@ -20041,7 +20144,7 @@
     {
      "title": "Extrapolation and Directional Anisotropic Behavior of Neural Operators for Power-Flow Applications",
      "lab_acronym": null,
-     "summary": "Examines extrapolation and directional anisotropic behaviour of neural operators applied to power-flow problems.",
+     "summary": "Investigate how neural operators extrapolate and behave anisotropically when applied to power-flow problems. The topic concerns the reliability of learned surrogates for power flow.",
      "project_types": [
       "master_thesis",
       "semester_master"
@@ -20454,6 +20557,102 @@
       "PowerModels.jl",
       "Ipopt",
       "LLM APIs"
+     ],
+     "language": "EN",
+     "supervisors": [
+      "Prof. Rahul Gupta"
+     ],
+     "status": "available",
+     "academic_period": null
+    }
+   ]
+  },
+  "https://www.epfl.ch/labs/grid-ess/wp-content/uploads/2026/11/MSc_Thesis_DistGridFill_Model_Correction.pdf": {
+   "key": {
+    "content_hash": "bc395baa3c09d8623ecdfc02d0b72d57397f5ab97daeb05471c6882b8b59c39b",
+    "prompt": "extract_v3:51fd7149",
+    "engine": "claude-code:haiku"
+   },
+   "lab_ids": [
+    "sti-grid-ess"
+   ],
+   "extracted_at": "2026-11-30T18:05:32+00:00",
+   "input_tokens": 5592,
+   "output_tokens": 885,
+   "truncated": false,
+   "error": null,
+   "page_kind": "single_project",
+   "page_updated_at": null,
+   "projects": [
+    {
+     "title": "Distribution Network Model Correction Using Local Measurements: Detecting and Correcting Record Errors with a Pretrained, Physics-Informed Graph Neural Network",
+     "lab_acronym": null,
+     "summary": "The project aims to turn the DistGridFill graph neural network into a framework that detects and corrects erroneous as well as missing entries in distribution-network records using local smart-meter measurements. It includes joint identification of customer phases and switch states in a three-phase differentiable power flow, calibrated uncertainty for prioritising line surveys, and pretraining over several planning rules.",
+     "project_types": [
+      "master_thesis",
+      "semester_master"
+     ],
+     "domains": [
+      "power systems",
+      "graph neural networks",
+      "distribution grids",
+      "uncertainty quantification"
+     ],
+     "skills": [
+      "Python",
+      "PyTorch",
+      "power-system analysis",
+      "three-phase power flow",
+      "pandapower",
+      "OpenDSS",
+      "optimization",
+      "statistics"
+     ],
+     "language": "EN",
+     "supervisors": [
+      "Prof. Rahul Gupta"
+     ],
+     "status": "available",
+     "academic_period": null
+    }
+   ]
+  },
+  "https://www.epfl.ch/labs/grid-ess/wp-content/uploads/2026/11/Project_Flexibility_Baselines.pdf": {
+   "key": {
+    "content_hash": "b6391ae42824840921734abc2cd4f9a07eaf65dbddc5c0a3b3d95d3ae8de4ab4",
+    "prompt": "extract_v3:51fd7149",
+    "engine": "claude-code:haiku"
+   },
+   "lab_ids": [
+    "sti-grid-ess"
+   ],
+   "extracted_at": "2026-11-30T18:05:37+00:00",
+   "input_tokens": 6206,
+   "output_tokens": 397,
+   "truncated": false,
+   "error": null,
+   "page_kind": "single_project",
+   "page_updated_at": null,
+   "projects": [
+    {
+     "title": "Physics-informed Counterfactual Baselines for Remunerating Residential Flexibility in Distribution Grids",
+     "lab_acronym": null,
+     "summary": "Develop and test a physics-informed counterfactual baseline that infers hidden household state (indoor temperature, battery state of charge, PV output) from smart-meter and weather data to settle residential flexibility payments from DSOs. The baseline is compared with standard baselines and settlement rules in simulation, with uncertainty bands.",
+     "project_types": [
+      "master_thesis"
+     ],
+     "domains": [
+      "power systems",
+      "flexibility markets",
+      "building energy modelling",
+      "state estimation"
+     ],
+     "skills": [
+      "Python",
+      "pandas",
+      "scikit-learn",
+      "CasADi",
+      "PyTorch"
      ],
      "language": "EN",
      "supervisors": [
@@ -21566,63 +21765,37 @@
   },
   "https://www.epfl.ch/labs/hummel-lab/student-projects/": {
    "key": {
-    "content_hash": "6549c00e469cc7d293548dad6c2ffd4714ab31ada476b71780fb22eaeb322bdc",
+    "content_hash": "5b75d8ec6baae75a8f9d9376547e77c2b38b1a4e1f6f39014e403d15f7d3c8eb",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "sv-uphummel"
    ],
-   "extracted_at": "2026-11-24T11:17:53+00:00",
-   "input_tokens": 12013,
-   "output_tokens": 3691,
+   "extracted_at": "2026-11-30T18:05:39+00:00",
+   "input_tokens": 10563,
+   "output_tokens": 3142,
    "truncated": false,
    "error": null,
    "page_kind": "project_list",
    "page_updated_at": null,
    "projects": [
     {
-     "title": "FLEX-TUS: fMRI Data Acquisition During a Reversal Learning Task After Thalamic TUS in a Healthy Cohort",
-     "lab_acronym": null,
-     "summary": "Collect structural and functional MRI data from a healthy cohort (n=20) performing a reversal-learning task after transcranial ultrasound stimulation of the mediodorsal thalamus, including recruitment and data collection. A side project on reinforcement learning modelling, ultrasound acoustic simulations or sonication placement planning may also be included.",
-     "project_types": [
-      "semester_bachelor",
-      "semester_master"
-     ],
-     "domains": [
-      "neuroimaging",
-      "neuromodulation",
-      "reinforcement learning",
-      "cognitive neuroscience"
-     ],
-     "skills": [
-      "Python",
-      "Matlab",
-      "fMRI"
-     ],
-     "language": "EN",
-     "supervisors": [
-      "Thomas Paul"
-     ],
-     "status": "available",
-     "academic_period": "From beginning of July 2026"
-    },
-    {
      "title": "Understanding the electrophysiological impact of striatal tTIS on the STN during effort-based decision-making through invasive recordings",
      "lab_acronym": null,
-     "summary": "Study how striatal temporal interference stimulation (tTIS) affects subthalamic nucleus local field potentials recorded through new-generation DBS implants in Parkinson's disease patients during an effort-based decision-making task, ON and OFF dopaminergic treatment, to find a neural signature of tTIS.",
+     "summary": "Study how striatal temporal interference stimulation (tTIS) affects subthalamic nucleus local field potentials during effort-based decision-making in Parkinson's disease patients, using new-generation DBS implants, to characterize a possible neural signature of tTIS. The student would help define the research question and carry out LFP preprocessing and analysis.",
      "project_types": [
       "master_thesis"
      ],
      "domains": [
       "neuroscience",
-      "deep brain stimulation",
+      "neuromodulation",
       "decision-making",
-      "neural signal processing"
+      "biomedical signal processing"
      ],
      "skills": [
-      "statistical analysis",
       "R",
+      "statistical analysis",
       "good computational skills"
      ],
      "language": "EN",
@@ -21630,24 +21803,25 @@
       "Simona Losacco"
      ],
      "status": "available",
-     "academic_period": "From Spring 2026"
+     "academic_period": null
     },
     {
      "title": "Neural network correlates of Temporal Interference Stimulation in human decision-making",
      "lab_acronym": null,
-     "summary": "Investigate the neural network correlates of effort-based decision-making and the neural effects of striatal temporal interference stimulation (tTIS) in healthy older participants scanned with fMRI, combining fMRI analysis and computational modelling.",
+     "summary": "Investigate the neural network correlates of effort-based decision-making and the neural effects of striatal temporal interference stimulation (tTIS) in healthy older participants during fMRI scanning, with a computational modelling component.",
      "project_types": [
       "master_thesis"
      ],
      "domains": [
       "neuroimaging",
       "decision-making",
-      "non-invasive brain stimulation",
+      "neuromodulation",
       "computational modeling"
      ],
      "skills": [
       "fMRI analysis",
-      "computational modelling",
+      "computational modeling",
+      "good computational skills",
       "French"
      ],
      "language": "EN",
@@ -21655,20 +21829,20 @@
       "Michele Di Ponzio"
      ],
      "status": "available",
-     "academic_period": "From Spring 2026"
+     "academic_period": null
     },
     {
      "title": "Dynamic coactivation patterns of motor networks in stroke patients during hand-gripper tasks",
      "lab_acronym": null,
-     "summary": "Use coactivation pattern (CAP) analysis of task-based fMRI to characterise time-resolved motor network dynamics during hand-gripper tasks in stroke patients, and relate CAP measures to motor performance and recovery.",
+     "summary": "Apply time-resolved coactivation pattern (CAP) analysis to task-based fMRI from stroke patients performing hand-gripper tasks, to characterize motor network dynamics and relate them to recovery outcomes such as grip strength and motor scores.",
      "project_types": [
       "semester_master"
      ],
      "domains": [
       "neuroimaging",
       "stroke rehabilitation",
-      "motor control",
-      "brain networks"
+      "motor neuroscience",
+      "brain network dynamics"
      ],
      "skills": [
       "Python",
@@ -21682,12 +21856,12 @@
       "Lisa Fleury"
      ],
      "status": "available",
-     "academic_period": "From Spring/Summer 2026"
+     "academic_period": null
     },
     {
      "title": "From slow waves to perturbational complexity: nonequilibrium brain dynamics after stroke",
      "lab_acronym": null,
-     "summary": "Link slow-wave dynamics measured with TMS-EEG and resting-state fMRI to temporal irreversibility and the perturbational complexity index in stroke patients, to understand network dysfunction and recovery potential.",
+     "summary": "Bridge slow-wave dynamics and perturbational complexity after stroke by combining TMS-EEG and resting-state fMRI, quantifying temporal irreversibility of slow waves, and linking these dynamics to network reorganization and behavior.",
      "project_types": [
       "master_thesis"
      ],
@@ -21695,7 +21869,7 @@
       "neuroimaging",
       "stroke",
       "brain dynamics",
-      "TMS-EEG"
+      "neurophysiology"
      ],
      "skills": [
       "Python",
@@ -21708,12 +21882,12 @@
       "Lisa Fleury"
      ],
      "status": "available",
-     "academic_period": "From January 2026"
+     "academic_period": null
     },
     {
      "title": "Hybrid EEG–fMRI mapping after stroke",
      "lab_acronym": null,
-     "summary": "Apply hybrid connectivity independent component analysis (connICA) to resting-state EEG and fMRI data from stroke patients to identify joint EEG–fMRI connectivity networks that differ between lesioned and healthy regions and track their changes during recovery.",
+     "summary": "Apply hybrid connectivity independent component analysis (connICA) to resting-state EEG and fMRI data from stroke patients to identify joint EEG–fMRI networks that differ between affected and healthy regions and track their changes during recovery.",
      "project_types": [
       "master_thesis"
      ],
@@ -21721,32 +21895,32 @@
       "neuroimaging",
       "stroke",
       "functional connectivity",
-      "EEG-fMRI"
+      "EEG"
      ],
      "skills": [
       "Python",
-      "MATLAB"
+      "MATLAB",
+      "connICA"
      ],
      "language": "EN",
      "supervisors": [
       "Giorgia Baron"
      ],
      "status": "available",
-     "academic_period": "From January 2026"
+     "academic_period": null
     },
     {
      "title": "Longitudinal analysis of post-stroke brain dynamics using DySCo",
      "lab_acronym": null,
-     "summary": "Apply the Dynamic Symmetric Connectivity Matrix (DySCo) framework to longitudinal fMRI data from stroke patients to derive time-varying connectivity and relate network dynamics measures to recovery.",
+     "summary": "Apply the Dynamic Symmetric Connectivity Matrix (DySCo) framework to longitudinal fMRI datasets from stroke patients to characterize how time-varying brain network organization evolves during recovery and relates to functional outcomes.",
      "project_types": [
-      "semester_master",
-      "master_thesis"
+      "semester_master"
      ],
      "domains": [
       "neuroimaging",
       "dynamic functional connectivity",
       "stroke",
-      "brain networks"
+      "network neuroscience"
      ],
      "skills": [
       "Python",
@@ -21758,12 +21932,12 @@
       "Giorgia Baron"
      ],
      "status": "available",
-     "academic_period": "From January 2026"
+     "academic_period": null
     },
     {
      "title": "Dissecting stimulation-induced mechanisms of post-stroke brain reorganization through BOLD co-fluctuation dynamics",
      "lab_acronym": null,
-     "summary": "Apply a cascade-based framework of BOLD co-fluctuation dynamics to resting-state fMRI from stroke patients acquired with and without temporal interference stimulation of the striatum, to identify stimulation-specific changes in brain dynamics and functional connectivity.",
+     "summary": "Apply a cascade-based framework of BOLD dynamics to resting-state fMRI from stroke patients with and without temporal interference stimulation of the striatum, to identify stimulation-specific changes in co-activation bursts, FC states and network dynamics.",
      "project_types": [
       "master_thesis"
      ],
@@ -21785,21 +21959,21 @@
       "Camille Proulx"
      ],
      "status": "available",
-     "academic_period": "From January 2026"
+     "academic_period": null
     },
     {
      "title": "Behavioral dynamics of hand motor performance in stroke patients: longitudinal and virtual lesion analyses",
      "lab_acronym": null,
-     "summary": "Analyse behavioural data from stroke patients performing an isometric hand-gripper task, comparing grip force performance across time points and between baseline and TMS-induced virtual lesion conditions to identify behavioural markers of recovery.",
+     "summary": "Analyze behavioral data from stroke patients performing an isometric hand-gripper task, comparing motor performance across post-stroke time points and between baseline and TMS-induced virtual lesion conditions to identify behavioral markers of recovery.",
      "project_types": [
       "semester_bachelor",
       "semester_master"
      ],
      "domains": [
+      "motor neuroscience",
       "stroke rehabilitation",
-      "motor control",
       "behavioral analysis",
-      "motor neuroscience"
+      "neurorehabilitation"
      ],
      "skills": [
       "Python",
@@ -21814,7 +21988,7 @@
       "Lisa Fleury"
      ],
      "status": "available",
-     "academic_period": "From Spring 2026"
+     "academic_period": null
     }
    ]
   },
@@ -23210,18 +23384,36 @@
     }
    ]
   },
+  "https://www.epfl.ch/labs/iig/page-40272-en-html/": {
+   "key": {
+    "content_hash": "a28d5b115666b4e32430c26d51b50b7025f427dc9793e2102cbdb73bb2f32988",
+    "prompt": "extract_v3:51fd7149",
+    "engine": "claude-code:haiku"
+   },
+   "lab_ids": [
+    "ic-iig"
+   ],
+   "extracted_at": "2026-11-30T18:05:51+00:00",
+   "input_tokens": 4129,
+   "output_tokens": 171,
+   "truncated": false,
+   "error": null,
+   "page_kind": "no_projects",
+   "page_updated_at": null,
+   "projects": []
+  },
   "https://www.epfl.ch/labs/imos/student-projects/": {
    "key": {
-    "content_hash": "0dd2404b1badabdf313a4b53ef00b9199d86bb3d50c07526c8f61e9503c62882",
+    "content_hash": "cd2c428e656ab3e1347b6d9299458f7999a9cc0c68c4850ea8bf0f89c7d62ae4",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "enac-imos"
    ],
-   "extracted_at": "2026-11-24T11:10:04+00:00",
-   "input_tokens": 8183,
-   "output_tokens": 2634,
+   "extracted_at": "2026-11-30T18:05:53+00:00",
+   "input_tokens": 8045,
+   "output_tokens": 3045,
    "truncated": false,
    "error": null,
    "page_kind": "project_list",
@@ -23230,7 +23422,7 @@
     {
      "title": "Structure-Aware Generative Models for Spatiotemporal Systems",
      "lab_acronym": null,
-     "summary": "Explore how structural information about sensor networks can be built into diffusion and flow matching generative models to improve their effectiveness and efficiency for spatiotemporal signal processing of industrial systems.",
+     "summary": "Explores how to incorporate spatiotemporal structural information into generative models (diffusion and flow matching) to model sensor-network dynamics in industrial systems. The goal is to improve their effectiveness and efficiency in spatiotemporal signal processing.",
      "project_types": [],
      "domains": [
       "generative models",
@@ -23241,7 +23433,6 @@
       "Python",
       "PyTorch",
       "machine learning",
-      "generative modeling",
       "flow matching"
      ],
      "language": "EN",
@@ -23254,11 +23445,11 @@
     {
      "title": "Physics-Informed Graph Neural Networks for Composite Material Simulation",
      "lab_acronym": null,
-     "summary": "Improve graph neural network surrogates of finite element simulations by adding physical and engineering inductive biases to the architecture, aiming for stable rollouts and simulation of dynamic oscillations of composite plates.",
+     "summary": "Builds physics/engineering inductive biases into a graph neural network surrogate for finite element simulations, aiming for more accurate and stable rollouts. The target application is dynamic oscillations of simple structures such as composite plates.",
      "project_types": [],
      "domains": [
-      "graph neural networks",
       "physics-informed machine learning",
+      "graph neural networks",
       "finite element simulation"
      ],
      "skills": [
@@ -23277,11 +23468,11 @@
     {
      "title": "Accurate Simulation of Materials with Graph Neural Network Finite Element Models",
      "lab_acronym": null,
-     "summary": "Incorporate material constitutive laws into a graph neural network so that it predicts material stress accurately, and evaluate this physics-informed approach against learning stress as a distinct objective.",
+     "summary": "Incorporates material constitutive laws into a graph neural network so it predicts material stress accurately, rather than treating stress as a separate learning objective. The approach is evaluated against learning stress directly.",
      "project_types": [],
      "domains": [
-      "graph neural networks",
       "physics-informed machine learning",
+      "graph neural networks",
       "materials simulation"
      ],
      "skills": [
@@ -23300,7 +23491,7 @@
     {
      "title": "Federated Foundation Models for Electricity Load Forecasting",
      "lab_acronym": null,
-     "summary": "Build a federated fine-tuning pipeline for time-series foundation models on public smart-meter data, using parameter-efficient methods such as LoRA, and benchmark it against zero-shot, local fine-tuning and centralised training for load forecasting.",
+     "summary": "Studies federated adaptation of time-series foundation models, using parameter-efficient methods such as LoRA, for electricity load forecasting on distributed smart-meter data. The project benchmarks federated fine-tuning against zero-shot, local fine-tuning and centralised training.",
      "project_types": [],
      "domains": [
       "federated learning",
@@ -23323,8 +23514,11 @@
     {
      "title": "Data-Driven Prioritization of Railway Track Inspections",
      "lab_acronym": null,
-     "summary": "Use historical SBB track measurements, infrastructure information and maintenance records to build predictive models and prioritisation strategies that identify track sections likely to need maintenance within a limited inspection budget.",
-     "project_types": [],
+     "summary": "Uses historical SBB track geometry measurements, infrastructure data and maintenance records to build predictive models that prioritise track sections for inspection within a limited budget. The student will work with real, imperfect railway data.",
+     "project_types": [
+      "semester_bachelor",
+      "semester_master"
+     ],
      "domains": [
       "predictive maintenance",
       "railway infrastructure",
@@ -23335,8 +23529,7 @@
       "NumPy",
       "pandas",
       "scikit-learn",
-      "supervised learning",
-      "statistics"
+      "NumPy"
      ],
      "language": "EN",
      "supervisors": [
@@ -23348,10 +23541,10 @@
     {
      "title": "Building Self-Improving AI Research Agents for Prognostics and Health Management",
      "lab_acronym": null,
-     "summary": "Scale up and extend a multi-step agentic AI workflow that extracts structured knowledge from prognostics and health management papers and links it to benchmark tasks and evaluation criteria, producing a literature-to-evaluation pipeline prototype.",
+     "summary": "Develops an agentic AI pipeline that extracts structured knowledge from prognostics and health management (PHM) research papers and links it to benchmark tasks and evaluation criteria. The expected outcome is a prototype literature-to-evaluation pipeline.",
      "project_types": [],
      "domains": [
-      "agentic ai",
+      "agentic AI",
       "prognostics and health management",
       "large language models"
      ],
@@ -23373,18 +23566,21 @@
     {
      "title": "Battery Lifetime Prediction under Changing Operating Conditions with Neural SDEs",
      "lab_acronym": null,
-     "summary": "Develop Neural Stochastic Differential Equations that learn battery degradation dynamics from simulated lifetime data generated with NASA's ProgPy, and forecast capacity and remaining useful life under changing future operating schedules.",
-     "project_types": [],
+     "summary": "Develops Neural Stochastic Differential Equations to model battery degradation and forecast capacity and remaining useful life under changing future operating conditions, using NASA's ProgPy battery simulator. The project compares the stochastic model with a deterministic Neural ODE.",
+     "project_types": [
+      "semester_bachelor",
+      "semester_master"
+     ],
      "domains": [
       "battery health prognostics",
-      "neural differential equations",
+      "stochastic differential equations",
       "time-series modelling"
      ],
      "skills": [
       "Python",
       "PyTorch",
-      "machine learning",
-      "stochastic differential equations"
+      "ProgPy",
+      "machine learning"
      ],
      "language": "EN",
      "supervisors": [
@@ -23394,16 +23590,45 @@
      "academic_period": null
     },
     {
+     "title": "Learned Layout Design for Wind Farm Expansion",
+     "lab_acronym": null,
+     "summary": "Aims to develop a learned approach, such as a graph-based generative model or reinforcement learning, that proposes locations for new wind turbines maximising annual energy production under wake effects and site constraints. The approach is compared with conventional optimisation.",
+     "project_types": [],
+     "domains": [
+      "wind energy",
+      "reinforcement learning",
+      "generative models"
+     ],
+     "skills": [
+      "Python",
+      "machine learning",
+      "reinforcement learning",
+      "graph neural networks",
+      "numerical optimization"
+     ],
+     "language": "EN",
+     "supervisors": [
+      "Jonatan Bella"
+     ],
+     "status": "available",
+     "academic_period": null
+    },
+    {
      "title": "Robust Multi-Modal 3D Reconstruction",
      "lab_acronym": null,
-     "summary": "Develop 3D scene reconstruction methods that combine RGB and thermal imaging without strict pixel-level alignment, using contrastive learning for cross-modal correspondences and feature alignment in 3D space.",
+     "summary": "Aims to make 3D scene reconstruction (NeRF and Gaussian Splatting based) robust to RGB and thermal modality mismatch, using contrastive learning for cross-modal correspondences and 3D feature alignment. The project extends the framework to semantic labels and weakly correlated inputs.",
      "project_types": [],
      "domains": [
       "computer vision",
-      "3d reconstruction",
+      "3D reconstruction",
       "multimodal learning"
      ],
-     "skills": [],
+     "skills": [
+      "thermal imaging",
+      "contrastive learning",
+      "NeRF",
+      "Gaussian Splatting"
+     ],
      "language": "EN",
      "supervisors": [
       "Chenghao Xu"
@@ -23414,7 +23639,7 @@
     {
      "title": "Test-time Domain Adaptation for OOD Detection",
      "lab_acronym": null,
-     "summary": "Improve out-of-distribution detection under domain shift by applying and modifying test-time domain adaptation methods so that detection works online during inference, with road anomaly detection as an application case.",
+     "summary": "Aims to improve out-of-distribution detection under domain shift by applying test-time domain adaptation techniques online during inference. The student will review existing test-time adaptation methods and modify them for OOD detection.",
      "project_types": [],
      "domains": [
       "out-of-distribution detection",
@@ -23451,25 +23676,48 @@
   },
   "https://www.epfl.ch/labs/inl/inl/student-projects/": {
    "key": {
-    "content_hash": "16207390d9ecaae232fe3978545c21b159973f85b41f102a13b18753c7386126",
+    "content_hash": "cac2f24599f67391caa01d63fe6d4755803bead603ee12224b7e0b6e749ef9d7",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "sti-inl"
    ],
-   "extracted_at": "2026-11-24T11:10:24+00:00",
-   "input_tokens": 10170,
-   "output_tokens": 8199,
+   "extracted_at": "2026-11-30T18:06:04+00:00",
+   "input_tokens": 10165,
+   "output_tokens": 9152,
    "truncated": false,
    "error": null,
    "page_kind": "project_list",
    "page_updated_at": null,
    "projects": [
     {
+     "title": "Efficient Test-time Adaptation for Intracortical Motor Decoding",
+     "lab_acronym": null,
+     "summary": "Develop unsupervised test-time adaptation methods to keep intracortical motor decoders for brain-computer interfaces stable across recording sessions, building on an existing ECoG pipeline. Directions include streaming-based inference, lower-cost or gradient-free adaptation, and combining with domain generalization.",
+     "project_types": [],
+     "domains": [
+      "brain-computer interfaces",
+      "test-time adaptation",
+      "motor decoding",
+      "representation learning"
+     ],
+     "skills": [
+      "PyTorch",
+      "signal processing",
+      "time series data"
+     ],
+     "language": "EN",
+     "supervisors": [
+      "Yuhan Xie"
+     ],
+     "status": "unknown",
+     "academic_period": null
+    },
+    {
      "title": "Exploring Mimed and Covert Speech Decoding from EEG",
      "lab_acronym": null,
-     "summary": "Design and validate an EEG experiment for mimed and covert speech, collect a dataset, and assess whether a small vocabulary can be decoded. The project also studies which electrode locations and reduced channel configurations give the best decoding performance. It is designed for two students, each responsible for one speech condition.",
+     "summary": "Design and validate an EEG experiment for mimed and covert speech, collect a dataset, and assess the feasibility of decoding a small vocabulary. The project also compares which electrode regions and reduced channel configurations carry the most speech information.",
      "project_types": [],
      "domains": [
       "eeg",
@@ -23486,141 +23734,141 @@
      "supervisors": [
       "Fei Tan"
      ],
-     "status": "available",
+     "status": "unknown",
      "academic_period": null
     },
     {
      "title": "Patient-Independent Seizure Detection from Intracranial EEG",
      "lab_acronym": null,
-     "summary": "Develop deep learning methods that detect seizures from intracranial EEG recordings and generalize to unseen patients. The project evaluates models on public datasets and studies learned representations to improve robustness across subjects.",
+     "summary": "Develop deep learning methods for seizure detection from intracranial EEG that generalise to unseen patients. Students evaluate models on public datasets and study learned representations to improve cross-subject robustness.",
      "project_types": [],
      "domains": [
       "seizure detection",
       "deep learning",
-      "biomedical signal processing"
+      "biomedical signal processing",
+      "representation learning"
      ],
      "skills": [
       "Python",
       "PyTorch",
-      "machine learning",
-      "signal processing",
-      "deep learning"
+      "signal processing"
      ],
      "language": "EN",
      "supervisors": [
       "Negin Safari",
       "Mohammad Kalbasi"
      ],
-     "status": "available",
+     "status": "unknown",
      "academic_period": null
     },
     {
      "title": "Speech Decoding for Brain-Computer Interfaces",
      "lab_acronym": null,
-     "summary": "Develop and evaluate deep learning models that decode speech from neural activity for speech brain-computer interfaces. The project explores strategies to improve generalization across sessions and conditions and analyzes learned neural representations.",
+     "summary": "Develop and evaluate deep learning models that decode speech from neural activity for speech brain-computer interfaces. The project also explores strategies for better generalisation across sessions and analysis of learned neural representations.",
      "project_types": [],
      "domains": [
-      "brain-computer interfaces",
       "speech decoding",
-      "deep learning"
+      "brain-computer interfaces",
+      "deep learning",
+      "neural signal processing"
      ],
      "skills": [
       "Python",
       "PyTorch",
-      "machine learning",
-      "deep learning",
-      "neural signal processing"
+      "sequence models"
      ],
      "language": "EN",
      "supervisors": [
       "Mohammad Kalbasi"
      ],
-     "status": "available",
+     "status": "unknown",
      "academic_period": null
     },
     {
      "title": "Circuit Design and Verification for a Low-Power Neural Network Accelerator for Neural Decoding",
      "lab_acronym": null,
-     "summary": "Design and verify circuits that operate near threshold voltage with low leakage power, starting with a level shifter and SRAM for a neural decoding accelerator. Students review the literature, define specifications with PhD researchers, and evaluate the fabricated integrated circuit. The project is part of a joint effort with Neuromorphic Cognitive Systems (UZH & ETHZ).",
+     "summary": "Design and verify low-power circuits operating near threshold voltage for a neural network accelerator used in neuromodulation systems. The initial phase covers a level shifter and SRAM design, followed by evaluation of a fabricated integrated circuit.",
      "project_types": [],
      "domains": [
-      "integrated circuit design",
-      "low-power circuits",
-      "neuromodulation hardware"
+      "circuit design",
+      "low-power electronics",
+      "neuromodulation",
+      "integrated circuits"
      ],
      "skills": [
       "Cadence",
       "Synopsys",
       "Innovus",
-      "custom circuit design",
-      "PrimePower",
-      "Monte Carlo simulation",
-      "PCB design"
+      "circuit analysis",
+      "Monte Carlo simulation"
      ],
      "language": "EN",
      "supervisors": [
-      "Huanshihong Deng"
+      "Fei Tan",
+      "Yuhan Xie"
      ],
-     "status": "available",
+     "status": "unknown",
      "academic_period": null
     },
     {
      "title": "Accurate movement trajectory decoding for high-performance brain-machine interfaces",
      "lab_acronym": null,
-     "summary": "Build a regressor that decodes continuous movement trajectories, such as hand or finger positions, from ECoG and/or spiking activity in patients. Students study informative biomarkers and implement feature-engineered and end-to-end machine learning models.",
+     "summary": "Build a regressor that decodes continuous movement trajectories, such as hand or finger positions, from ECoG and/or spiking activity in patients. The project studies neural biomarkers and compares feature-engineered and end-to-end models.",
      "project_types": [],
      "domains": [
       "brain-machine interfaces",
-      "movement decoding",
-      "machine learning"
+      "machine learning",
+      "biomedical signal processing",
+      "neural decoding"
      ],
      "skills": [
       "Python",
       "Matlab",
-      "machine learning",
-      "signal processing"
+      "signal processing",
+      "machine learning"
      ],
      "language": "EN",
      "supervisors": [
-      "Xiaoyong Ni",
-      "Yuhan Xie"
+      "Huanshihong Deng"
      ],
-     "status": "available",
+     "status": "unknown",
      "academic_period": null
     },
     {
      "title": "Circuit design for stimulation artifact cancellation in concurrent neural recording and stimulation",
      "lab_acronym": null,
-     "summary": "Design artifact cancellation circuits that remove large stimulation artifacts from low-amplitude neural recordings during concurrent recording and stimulation. Candidate algorithms and hardware architectures are explored and assessed with Cadence simulations, with the goal of prototype integrated circuits.",
+     "summary": "Design artifact cancellation circuits in Cadence that remove large stimulation artifacts from low-amplitude neural recordings during concurrent recording and stimulation. The project explores algorithms and hardware architectures and assesses their circuit complexity.",
      "project_types": [],
      "domains": [
+      "integrated circuits",
       "neural interfaces",
       "neurostimulation",
       "analog circuit design"
      ],
      "skills": [
       "Cadence",
-      "analog/mixed-signal or digital CMOS IC design",
+      "CMOS integrated circuit design",
       "Matlab",
       "PCB design"
      ],
      "language": "EN",
      "supervisors": [
-      "Daney Alex",
-      "Yiheng Fu"
+      "Xiaoyong Ni",
+      "Yuhan Xie"
      ],
-     "status": "available",
+     "status": "unknown",
      "academic_period": null
     },
     {
      "title": "Resource-efficient machine learning algorithm design for on-implant neurological symptom detection",
      "lab_acronym": null,
-     "summary": "Develop efficient machine learning models that process electrophysiological neural data in real time for neurological symptom detection on implants. Students focus on low power, small chip area, fast inference, or a trade-off between these metrics, and estimate hardware complexity.",
+     "summary": "Develop an efficient machine learning model that processes electrophysiological data in real time for neurological symptom detection on tiny neural implants. The goal is low power, small on-chip area and fast inference, evaluated on EEG, ECoG or spike data.",
      "project_types": [],
      "domains": [
-      "on-implant processing",
       "machine learning",
-      "neural signal processing"
+      "neural implants",
+      "biomedical signal processing",
+      "hardware efficiency"
      ],
      "skills": [
       "Python",
@@ -23630,45 +23878,48 @@
      ],
      "language": "EN",
      "supervisors": [
-      "Fei Tan",
-      "Huanshihong Deng"
+      "Daney Alex",
+      "Yiheng Fu"
      ],
-     "status": "available",
+     "status": "unknown",
      "academic_period": null
     },
     {
      "title": "Machine learning chip design for on-implant neural decoding",
      "lab_acronym": null,
-     "summary": "Design an efficient feature extraction and/or machine learning processor that classifies or decodes neural data in real time on an implant. Candidate algorithms are designed in Cadence and assessed for power, area, and latency, and prototype integrated circuits are tested.",
+     "summary": "Design an efficient feature extraction and/or machine learning processor that classifies or decodes neural data in real time on implants. Candidate algorithms are assessed for power, area and latency using Cadence simulations.",
      "project_types": [],
      "domains": [
-      "hardware for neural decoding",
-      "chip design",
-      "machine learning"
+      "integrated circuits",
+      "neural decoding",
+      "machine learning hardware",
+      "neural interfaces"
      ],
      "skills": [
       "Cadence",
-      "analog/mixed-signal or digital CMOS IC design",
+      "analog/mixed-signal design",
+      "digital CMOS design",
       "machine learning",
       "PCB design"
      ],
      "language": "EN",
      "supervisors": [
-      "Huanshihong Deng",
-      "Fei Tan"
+      "Fei Tan",
+      "Huanshihong Deng"
      ],
-     "status": "available",
+     "status": "unknown",
      "academic_period": null
     },
     {
      "title": "Detecting mental fatigue and symptoms of psychiatric disorders from continuous neuronal recordings",
      "lab_acronym": null,
-     "summary": "Explore machine learning methods that detect the onset of mental fatigue and neuropsychiatric symptoms from multi-channel ECoG and LFP recordings, mainly in primates. Students study biomarkers and optimize detection accuracy and latency.",
+     "summary": "Explore machine learning methods for detecting the onset of mental fatigue and neuropsychiatric symptoms from multi-channel ECoG and LFP recordings in primates, and possibly humans. The goal is high classification accuracy with low detection latency.",
      "project_types": [],
      "domains": [
-      "neuropsychiatric disorders",
-      "biomarkers",
-      "machine learning"
+      "mental fatigue detection",
+      "machine learning",
+      "biomedical signal processing",
+      "neural interfaces"
      ],
      "skills": [
       "Python",
@@ -23680,30 +23931,31 @@
      "supervisors": [
       "Jinhan Liu"
      ],
-     "status": "available",
+     "status": "unknown",
      "academic_period": null
     },
     {
      "title": "Exploring Representation Learning for Neural Signal Decoders",
      "lab_acronym": null,
-     "summary": "Improve representation learning for neural signal decoders used in brain-spine interfaces, decoding ECoG signals from movement attempts. Proposed directions include vector-quantization on transformer foundation models, comparing self-supervised approaches, and applying neural collapse theory to generalization.",
+     "summary": "Improve representation learning for neural signal decoders used in a Brain Spine Interface that decodes ECoG signals from movement attempts. Directions include vector-quantization on a transformer foundation model, comparing self-supervised methods, and applying Neural Collapse theory to generalisation.",
      "project_types": [],
      "domains": [
       "representation learning",
       "brain-computer interfaces",
+      "self-supervised learning",
       "foundation models"
      ],
      "skills": [
       "Python",
       "PyTorch",
-      "self-supervised learning",
-      "signal processing"
+      "time series data",
+      "self-supervised learning"
      ],
      "language": "EN",
      "supervisors": [
       "Yuhan Xie"
      ],
-     "status": "available",
+     "status": "unknown",
      "academic_period": null
     }
    ]
@@ -24020,16 +24272,16 @@
   },
   "https://www.epfl.ch/labs/ivrl/available-projects/": {
    "key": {
-    "content_hash": "97a9d9870581757a3a67ad12e184195717aafaf9b42af5a5146ac880a9c668b1",
+    "content_hash": "3cd01765335fd329b7a16e40c454c758fc52d19f6f8d284200a757b9a88991c2",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "ic-ivrl"
    ],
-   "extracted_at": "2026-11-24T11:11:05+00:00",
-   "input_tokens": 5445,
-   "output_tokens": 831,
+   "extracted_at": "2026-11-30T18:06:41+00:00",
+   "input_tokens": 7854,
+   "output_tokens": 941,
    "truncated": false,
    "error": null,
    "page_kind": "project_list",
@@ -24038,7 +24290,7 @@
     {
      "title": "Dataset Acquisition for Low-Light Image Denoising",
      "lab_acronym": null,
-     "summary": "Build a new dataset of clean-noisy image pairs and dark calibration frames captured at many exposure times, to extend the 2-Shots in the Dark low-light denoising method to a wider range of exposure times and sensor temperatures. The student captures, organizes and preprocesses the data, then publishes it on Hugging Face with a dataset card. All acquisition equipment is provided by the lab.",
+     "summary": "Build a new dataset of clean-noisy RAW image pairs and dark calibration frames captured at many exposure times, to extend the 2-Shots in the Dark noise-estimation method to a wider range of exposures and sensor temperatures. The dataset will be published on Hugging Face with a dataset card.",
      "project_types": [
       "semester_bachelor",
       "semester_master"
@@ -24046,12 +24298,11 @@
      "domains": [
       "computational photography",
       "image denoising",
-      "low-light imaging",
-      "image processing"
+      "low-light imaging"
      ],
      "skills": [
-      "Basics of image and signal processing",
-      "DSLR shooting in manual mode (ISO, exposure time)",
+      "Image and signal processing basics",
+      "DSLR shooting in manual mode",
       "Python",
       "PyTorch"
      ],
@@ -24059,6 +24310,31 @@
      "supervisors": [
       "Liying Lu",
       "Raphael Achddou"
+     ],
+     "status": "available",
+     "academic_period": "Spring 2027"
+    },
+    {
+     "title": "Efficient RAW Burst Denoising",
+     "lab_acronym": null,
+     "summary": "Design and analyse an efficient learned RAW burst denoiser that reduces computation and memory compared with existing burst denoising networks while keeping restoration quality. The work covers profiling of baselines, efficient architectures and alignment, fusion, knowledge distillation and quantization.",
+     "project_types": [
+      "semester_master"
+     ],
+     "domains": [
+      "burst denoising",
+      "efficient deep learning",
+      "computational photography"
+     ],
+     "skills": [
+      "PyTorch",
+      "Deep learning frameworks",
+      "Image processing",
+      "Computer vision fundamentals"
+     ],
+     "language": "EN",
+     "supervisors": [
+      "Liying Lu"
      ],
      "status": "available",
      "academic_period": "Spring 2027"
@@ -26369,16 +26645,16 @@
   },
   "https://www.epfl.ch/labs/lapis/enseignement/projets-de-master/": {
    "key": {
-    "content_hash": "f246b8b1c0f267a30452e23a9d1cc8fcf1f9d89bbfd8bbfa936ced063afad349",
+    "content_hash": "e991a092e9cfccdbe95c807d1329cb6b86d13859fb4f1881d3fa0b473e47a5f5",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "enac-lapis"
    ],
-   "extracted_at": "2026-11-24T11:31:09+00:00",
-   "input_tokens": 6113,
-   "output_tokens": 601,
+   "extracted_at": "2026-11-30T18:06:45+00:00",
+   "input_tokens": 5641,
+   "output_tokens": 500,
    "truncated": false,
    "error": null,
    "page_kind": "no_projects",
@@ -26809,16 +27085,16 @@
   },
   "https://www.epfl.ch/labs/lasig/teaching/": {
    "key": {
-    "content_hash": "3a2405b14cccea9c6c1d218ac67c646c4c7607bc3eb07dd6fc68248ca6d331ed",
+    "content_hash": "8a66b9e6ab64cb5f17d65fcaf91f69fe517f27c3ded399534f4f1e39b912c078",
     "prompt": "extract_v3:51fd7149",
     "engine": "claude-code:haiku"
    },
    "lab_ids": [
     "enac-lasig"
    ],
-   "extracted_at": "2026-11-24T11:31:17+00:00",
-   "input_tokens": 45610,
-   "output_tokens": 195,
+   "extracted_at": "2026-11-30T18:06:49+00:00",
+   "input_tokens": 45140,
+   "output_tokens": 162,
    "truncated": true,
    "error": null,
    "page_kind": "no_projects",
@@ -27419,42 +27695,6 @@
      "academic_period": null
     }
    ]
-  },
-  "https://www.epfl.ch/labs/lbm/teaching/": {
-   "key": {
-    "content_hash": "1ea5b21c17bc27b96ed7f74991e46ed22942888007f0353802084950386d9cfa",
-    "prompt": "extract_v3:51fd7149",
-    "engine": "claude-code:haiku"
-   },
-   "lab_ids": [
-    "sv-updalpe"
-   ],
-   "extracted_at": "2026-11-24T11:18:17+00:00",
-   "input_tokens": 4493,
-   "output_tokens": 653,
-   "truncated": false,
-   "error": null,
-   "page_kind": "no_projects",
-   "page_updated_at": null,
-   "projects": []
-  },
-  "https://www.epfl.ch/labs/lbm/wp-content/uploads/2018/10/BSM-Syllabus-Final.pdf": {
-   "key": {
-    "content_hash": "f6830ef79f96889161dc54454205a4b46feaf4bf118e8f709aedc4d41192315c",
-    "prompt": "extract_v3:51fd7149",
-    "engine": "claude-code:haiku"
-   },
-   "lab_ids": [
-    "sv-updalpe"
-   ],
-   "extracted_at": "2026-11-24T11:18:25+00:00",
-   "input_tokens": 6568,
-   "output_tokens": 232,
-   "truncated": false,
-   "error": null,
-   "page_kind": "no_projects",
-   "page_updated_at": null,
-   "projects": []
   },
   "https://www.epfl.ch/labs/lbmm/students-projects/": {
    "key": {
@@ -33491,183 +33731,6 @@
     }
    ]
   },
-  "https://www.epfl.ch/labs/lpac/wp-content/uploads/2026/05/Master-semester-Project-Fall-2026-Optical-detection-of-matrix-cracking-in-glass-fibre-composites-using-fluorescent-mechanophores.pdf": {
-   "key": {
-    "content_hash": "b136cf1f44e7bfcc4ce891e51e2a015663ec3a0fbf56785b684c249ba9911055",
-    "prompt": "extract_v3:51fd7149",
-    "engine": "claude-code:haiku"
-   },
-   "lab_ids": [
-    "sti-lpac"
-   ],
-   "extracted_at": "2026-11-24T10:18:54+00:00",
-   "input_tokens": 5014,
-   "output_tokens": 986,
-   "truncated": false,
-   "error": null,
-   "page_kind": "single_project",
-   "page_updated_at": null,
-   "projects": [
-    {
-     "title": "Optical detection of matrix cracking in glass-fibre composites using fluorescent mechanophores",
-     "lab_acronym": null,
-     "summary": "The student prepares epoxy formulations containing force-responsive mechanophores as the matrix of glass-fibre composites. The goal is to check whether matrix microcracks can be reported by a local fluorescence response, using optical and fluorescence microscopy on mechanically tested samples.",
-     "project_types": [
-      "semester_master"
-     ],
-     "domains": [
-      "composite materials",
-      "polymer chemistry",
-      "mechanoresponsive materials",
-      "structural damage detection"
-     ],
-     "skills": [
-      "polymer chemistry",
-      "composites",
-      "fluorescence spectroscopy",
-      "optical and fluorescence microscopy",
-      "mechanical testing"
-     ],
-     "language": "EN",
-     "supervisors": [
-      "Jessica Clough",
-      "Véronique Michaud"
-     ],
-     "status": "available",
-     "academic_period": "Fall 2026"
-    }
-   ]
-  },
-  "https://www.epfl.ch/labs/lpac/wp-content/uploads/2026/05/Master-semester-Project-Fall-2026-Upcycling-of-recycled-carbon-fibers-for-the-new-generation-FRP-composites.pdf": {
-   "key": {
-    "content_hash": "f9f9d0fca850566dc1a0d8f93907225d59d7f283f68589034cef884669ec4984",
-    "prompt": "extract_v3:51fd7149",
-    "engine": "claude-code:haiku"
-   },
-   "lab_ids": [
-    "sti-lpac"
-   ],
-   "extracted_at": "2026-11-24T10:19:03+00:00",
-   "input_tokens": 4874,
-   "output_tokens": 675,
-   "truncated": false,
-   "error": null,
-   "page_kind": "single_project",
-   "page_updated_at": null,
-   "projects": [
-    {
-     "title": "Upcycling of recycled carbon fibers for the new generation FRP composites",
-     "lab_acronym": null,
-     "summary": "Design sizing coatings for thermally recycled carbon fibers, targeted at epoxy and Elium matrices, to restore surface functionality and interfacial strength lost during thermal recycling. Interfacial strength will be characterized with IFSS tests and bulk properties with ILSS tests. The project is an industrial collaboration with Composite Recycling, which supplies the fibers and requires a non-disclosure agreement.",
-     "project_types": [
-      "semester_master"
-     ],
-     "domains": [
-      "composite materials",
-      "carbon fiber recycling",
-      "surface treatment",
-      "fiber-matrix interface"
-     ],
-     "skills": [
-      "composite fabrication",
-      "composite infusion",
-      "experimental lab work"
-     ],
-     "language": "EN",
-     "supervisors": [
-      "Rishi Raj"
-     ],
-     "status": "available",
-     "academic_period": "Fall 2026"
-    }
-   ]
-  },
-  "https://www.epfl.ch/labs/lpac/wp-content/uploads/2026/05/Master-semester-Project-Fall-2026-Wear-Resistant-Superhydrophobic-Surfaces.pdf": {
-   "key": {
-    "content_hash": "2790effa06b0b21fce441ddfde7a8810d41148741b989f34fe85bf5c52bdeb91",
-    "prompt": "extract_v3:51fd7149",
-    "engine": "claude-code:haiku"
-   },
-   "lab_ids": [
-    "sti-lpac"
-   ],
-   "extracted_at": "2026-11-24T10:19:09+00:00",
-   "input_tokens": 4886,
-   "output_tokens": 351,
-   "truncated": false,
-   "error": null,
-   "page_kind": "single_project",
-   "page_updated_at": null,
-   "projects": [
-    {
-     "title": "Wear Resistant Superhydrophobic Surfaces",
-     "lab_acronym": null,
-     "summary": "Develop wear-resistant superhydrophobic coatings using a UV-curable silicone acrylate binder and surface-methacrylated fumed silica nanoparticles. The covalent bonds formed during UV photopolymerization between the nanoparticles and the binder are expected to improve abrasion resistance.",
-     "project_types": [
-      "semester_master"
-     ],
-     "domains": [
-      "surface engineering",
-      "superhydrophobic coatings",
-      "polymer chemistry",
-      "materials science"
-     ],
-     "skills": [],
-     "language": "EN",
-     "supervisors": [
-      "Michele Bonacina"
-     ],
-     "status": "available",
-     "academic_period": "Fall 2026"
-    }
-   ]
-  },
-  "https://www.epfl.ch/labs/lpac/wp-content/uploads/2026/05/Master-semester-project-fall-2026-Vitrimer-formulations-for-circular-composite-industry.pdf": {
-   "key": {
-    "content_hash": "b4afad970adfe45e235035d18f6dcd4cdd99c399c23594426dff5b3b9da6ad3b",
-    "prompt": "extract_v3:51fd7149",
-    "engine": "claude-code:haiku"
-   },
-   "lab_ids": [
-    "sti-lpac"
-   ],
-   "extracted_at": "2026-11-24T10:19:15+00:00",
-   "input_tokens": 4741,
-   "output_tokens": 429,
-   "truncated": false,
-   "error": null,
-   "page_kind": "single_project",
-   "page_updated_at": "2026-05-01",
-   "projects": [
-    {
-     "title": "Vitrimer formulations for circular composite industry",
-     "lab_acronym": null,
-     "summary": "Develop new vitrimer resin formulations for fiber reinforced polymer composites that can be recycled, repaired, or reprocessed at end-of-life while keeping thermoset-like performance. The work covers resin formulation and optimization, rheological and curing tests, thermo-mechanical characterization, and composite manufacturing and reprocessing, as part of an Innosuisse project with Huntsman.",
-     "project_types": [
-      "semester_master"
-     ],
-     "domains": [
-      "polymer chemistry",
-      "composite materials",
-      "circular economy",
-      "materials processing"
-     ],
-     "skills": [
-      "rheology",
-      "thermo-mechanical characterization",
-      "resin formulation"
-     ],
-     "language": "EN",
-     "supervisors": [
-      "Jean-Baptiste Desbrest",
-      "Martyn Wakeman",
-      "Véronique Michaud"
-     ],
-     "status": "available",
-     "academic_period": "Fall 2026"
-    }
-   ]
-  },
   "https://www.epfl.ch/labs/lpac/wp-content/uploads/2026/05/PdM-Fall-2026-Design-Optimisation-and-Experimental-Testing-of-Composite-T-joints.pdf": {
    "key": {
     "content_hash": "3e9314ffb61c09aaa1bff5ed0a3cf20ace9ec823976b57ffc45f0f86ed16af7e",
@@ -33862,96 +33925,6 @@
     }
    ]
   },
-  "https://www.epfl.ch/labs/lpac/wp-content/uploads/2026/06/Master-semester-Project-Fall-2026-Assessment-of-the-residual-stresses-of-composites-produced-by-frontal-polymerisation.pdf": {
-   "key": {
-    "content_hash": "1f26c1fd68ba33a4891e59aee74623da753c335b23cb6907b9963ae769e4e7fb",
-    "prompt": "extract_v3:51fd7149",
-    "engine": "claude-code:haiku"
-   },
-   "lab_ids": [
-    "sti-lpac"
-   ],
-   "extracted_at": "2026-11-24T10:19:52+00:00",
-   "input_tokens": 5246,
-   "output_tokens": 401,
-   "truncated": false,
-   "error": null,
-   "page_kind": "single_project",
-   "page_updated_at": "2026-06-01",
-   "projects": [
-    {
-     "title": "Assessment of the residual stresses of composites produced by frontal polymerisation",
-     "lab_acronym": null,
-     "summary": "The project aims to assess residual stresses in carbon fibre reinforced polymer composites produced by frontal polymerisation, comparing them with oven-cured composites. The student will manufacture laminates, measure strains via warpage or slitting techniques, and back-calculate the stresses.",
-     "project_types": [
-      "semester_master"
-     ],
-     "domains": [
-      "composite processing",
-      "residual stresses",
-      "frontal polymerisation",
-      "materials science"
-     ],
-     "skills": [
-      "composite manufacturing",
-      "hand layup",
-      "image analysis",
-      "interferometry",
-      "machining"
-     ],
-     "language": "EN",
-     "supervisors": [
-      "Ander Aracama Ruiz de Alegría",
-      "Prof. Véronique Michaud"
-     ],
-     "status": "available",
-     "academic_period": "Fall 2026"
-    }
-   ]
-  },
-  "https://www.epfl.ch/labs/lpac/wp-content/uploads/2026/06/Master-semester-Project-Fall-2026-Closed-Loop-Recycling-of-Photocured-Glass-Fiber-Reinforced-Composites-Based-on-Transesterification.pdf": {
-   "key": {
-    "content_hash": "599351112a27f8d13efb53297980e1470cb1bca16d571bc8b35464b8f26856ab",
-    "prompt": "extract_v3:51fd7149",
-    "engine": "claude-code:haiku"
-   },
-   "lab_ids": [
-    "sti-lpac"
-   ],
-   "extracted_at": "2026-11-24T10:19:57+00:00",
-   "input_tokens": 5312,
-   "output_tokens": 618,
-   "truncated": false,
-   "error": null,
-   "page_kind": "single_project",
-   "page_updated_at": null,
-   "projects": [
-    {
-     "title": "Closed-Loop Recycling of Photocured Glass-Fiber Reinforced Composites Based on Transesterification",
-     "lab_acronym": null,
-     "summary": "Develop a dual-cure vitrimer resin based on Aza-Michael addition followed by UV photopolymerization, with transesterification chemistry enabling recyclability. The student will manufacture glass-fiber composites by vacuum infusion, test their thermo-mechanical and vitrimeric properties, and assess closed-loop depolymerization and reuse of recovered fibers and resin.",
-     "project_types": [
-      "semester_master"
-     ],
-     "domains": [
-      "polymer chemistry",
-      "composite materials",
-      "vitrimers",
-      "recycling",
-      "sustainable materials"
-     ],
-     "skills": [],
-     "language": "EN",
-     "supervisors": [
-      "Anthony Hoogmartens",
-      "Véronique Michaud",
-      "Yves Leterrier"
-     ],
-     "status": "available",
-     "academic_period": "Fall 2026"
-    }
-   ]
-  },
   "https://www.epfl.ch/labs/lpac/wp-content/uploads/2026/06/PdM-Fall-2026-Upcycling-the-recycled-carbon-fibers-by-tailoring-the-interface.pdf": {
    "key": {
     "content_hash": "4f28ddc8c35db151af1693d7b6b896744aa60e4af1f349f7baff6bf6e7277548",
@@ -33989,140 +33962,6 @@
      "language": "EN",
      "supervisors": [
       "Rishi Raj"
-     ],
-     "status": "available",
-     "academic_period": "Fall 2026"
-    }
-   ]
-  },
-  "https://www.epfl.ch/labs/lpac/wp-content/uploads/2026/08/Master-semester-Project-Fall-2026-Effect-of-temperature-on-fluid-properties-and-flow-patterns-in-LCM.pdf": {
-   "key": {
-    "content_hash": "c0871b38b5639a614ccacd889d4ff532f1f0ad3d49e0d841e7d1c4e4b243a1b0",
-    "prompt": "extract_v3:51fd7149",
-    "engine": "claude-code:haiku"
-   },
-   "lab_ids": [
-    "sti-lpac"
-   ],
-   "extracted_at": "2026-11-24T10:20:09+00:00",
-   "input_tokens": 6898,
-   "output_tokens": 758,
-   "truncated": false,
-   "error": null,
-   "page_kind": "single_project",
-   "page_updated_at": null,
-   "projects": [
-    {
-     "title": "Effect of temperature on fluid properties and flow patterns in LCM",
-     "lab_acronym": null,
-     "summary": "Investigate how elevated temperature affects flow-front dynamics and impregnation patterns in fibrous preforms during liquid composite molding, using a heated mold and a PEG / zinc iodide model liquid. The project characterises the temperature-dependent surface tension, viscosity, density, thermal conductivity and specific heat of the model liquid.",
-     "project_types": [
-      "semester_master"
-     ],
-     "domains": [
-      "composite manufacturing",
-      "porous media flow",
-      "heat transfer",
-      "rheology"
-     ],
-     "skills": [],
-     "language": "EN",
-     "supervisors": [
-      "Nilufar Balighieh",
-      "Valentin Rougier",
-      "Véronique Michaud"
-     ],
-     "status": "available",
-     "academic_period": "Fall 2026"
-    }
-   ]
-  },
-  "https://www.epfl.ch/labs/lpac/wp-content/uploads/2026/09/Master-semester-Project-Fall-2026-Life-Cycle-Assessment-and-Circularity-Strategy-for-On-Campus-3D-Printing-Waste-Recycling.pdf": {
-   "key": {
-    "content_hash": "13d1a33573093ddf470e4fbafb11d95392f2dd15fb7a652104f288ecf865fb86",
-    "prompt": "extract_v3:51fd7149",
-    "engine": "claude-code:haiku"
-   },
-   "lab_ids": [
-    "sti-lpac"
-   ],
-   "extracted_at": "2026-11-24T10:20:17+00:00",
-   "input_tokens": 5660,
-   "output_tokens": 1161,
-   "truncated": false,
-   "error": null,
-   "page_kind": "single_project",
-   "page_updated_at": null,
-   "projects": [
-    {
-     "title": "Life Cycle Assessment and Circularity Strategy for On-Campus 3D Printing Waste Recycling",
-     "lab_acronym": null,
-     "summary": "Perform a Life Cycle Assessment of ReSpool's PETG filament recycling system and use the results to develop a long-term circularity strategy. The work covers material flows from waste collection to new filament production and compares centralized and decentralized recycling scenarios, including transportation, energy and geographic expansion.",
-     "project_types": [
-      "semester_master"
-     ],
-     "domains": [
-      "life cycle assessment",
-      "circular economy",
-      "waste management",
-      "environmental engineering"
-     ],
-     "skills": [
-      "Life Cycle Assessment",
-      "Environmental engineering",
-      "Data analysis",
-      "Systems modelling",
-      "Scenario analysis"
-     ],
-     "language": "EN",
-     "supervisors": [
-      "Yves Leterrier"
-     ],
-     "status": "available",
-     "academic_period": "2026-2027"
-    }
-   ]
-  },
-  "https://www.epfl.ch/labs/lpac/wp-content/uploads/2026/09/Master-semester-project-Fall-2026-Upcycling-discarded-glass-fiber-waste-into-short-fiber-reinforced-thermoplastic-composites.pdf": {
-   "key": {
-    "content_hash": "5b84567c62cd0afa76f35c1dc39d98691637c6f9605a926abbee203fc2eb8955",
-    "prompt": "extract_v3:51fd7149",
-    "engine": "claude-code:haiku"
-   },
-   "lab_ids": [
-    "sti-lpac"
-   ],
-   "extracted_at": "2026-11-24T10:20:25+00:00",
-   "input_tokens": 4975,
-   "output_tokens": 425,
-   "truncated": false,
-   "error": null,
-   "page_kind": "single_project",
-   "page_updated_at": null,
-   "projects": [
-    {
-     "title": "Upcycling discarded glass fiber waste into short fiber reinforced thermoplastic composites",
-     "lab_acronym": null,
-     "summary": "Develop an industrial pathway to reintegrate short recycled glass fibers as reinforcement in thermoplastic composites, combining surface restoration, morphology control and compounding validation. The student compares processability and mechanical performance of virgin versus recycled fibers in short fiber reinforced composites (SFRC), using twin-screw compounding, compression molding, optical analysis and mechanical characterization.",
-     "project_types": [
-      "semester_master"
-     ],
-     "domains": [
-      "materials science",
-      "composites",
-      "recycling",
-      "polymer processing"
-     ],
-     "skills": [
-      "twin-screw extrusion",
-      "compression molding",
-      "mechanical characterization",
-      "optical analysis"
-     ],
-     "language": "EN",
-     "supervisors": [
-      "Charles Cantenot",
-      "Véronique Michaud"
      ],
      "status": "available",
      "academic_period": "Fall 2026"
