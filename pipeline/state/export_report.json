@@ -1,27 +1,26 @@
 {
- "generated_at": "2026-11-24T12:39:40+00:00",
+ "generated_at": "2026-12-07T18:15:35+00:00",
  "labs": 462,
  "labs_by_status": {
-  "ok": 281,
-  "pending": 123,
-  "none": 16,
-  "auto": 35,
+  "ok": 287,
+  "pending": 100,
+  "none": 68,
   "js_rendered": 1,
   "restricted": 3,
   "blocked": 2,
   "error": 1
  },
- "labs_with_projects": 172,
- "projects": 1215,
+ "labs_with_projects": 173,
+ "projects": 1257,
  "projects_by_status": {
-  "available": 1067,
-  "unknown": 140,
+  "available": 1123,
+  "unknown": 126,
   "reserved": 8
  },
- "pages_crawled": 737,
- "pages_extracted": 737,
+ "pages_crawled": 766,
+ "pages_extracted": 722,
  "pages_failed": 0,
- "pages_not_yet_extracted": 0,
- "extraction_tokens_in": 4355971,
- "extraction_tokens_out": 694402
+ "pages_not_yet_extracted": 44,
+ "extraction_tokens_in": 4305408,
+ "extraction_tokens_out": 699755
 }
